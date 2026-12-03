@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<plugin game="Halo1MCC" baseSize="0x80">
+	<!-- generated from Invader's definitions by converter\tools\invader2assembly.py -->
+ <tagblock name="objects" offset="0x0" elementSize="0x14">
+  <int16 name="animation" offset="0x0" />
+  <enum16 name="function" offset="0x2">
+   <option name="a out" value="0x0" />
+   <option name="b out" value="0x1" />
+   <option name="c out" value="0x2" />
+   <option name="d out" value="0x3" />
+  </enum16>
+  <enum16 name="function controls" offset="0x4">
+   <option name="frame" value="0x0" />
+   <option name="scale" value="0x1" />
+  </enum16>
+ </tagblock>
+ <tagblock name="units" offset="0xC" elementSize="0x64">
+  <ascii name="label" offset="0x0" size="0x20" />
+  <float32 name="right yaw per frame" offset="0x20" />
+  <float32 name="left yaw per frame" offset="0x24" />
+  <uint16 name="right frame count" offset="0x28" />
+  <uint16 name="left frame count" offset="0x2A" />
+  <float32 name="down pitch per frame" offset="0x2C" />
+  <float32 name="up pitch per frame" offset="0x30" />
+  <uint16 name="down pitch frame count" offset="0x34" />
+  <uint16 name="up pitch frame count" offset="0x36" />
+  <tagblock name="animations" offset="0x40" elementSize="0x2">
+   <int16 name="animation" offset="0x0" />
+  </tagblock>
+  <tagblock name="ik points" offset="0x4C" elementSize="0x40">
+   <ascii name="marker" offset="0x0" size="0x20" />
+   <ascii name="attach to marker" offset="0x20" size="0x20" />
+  </tagblock>
+  <tagblock name="weapons" offset="0x58" elementSize="0xBC">
+   <ascii name="name" offset="0x0" size="0x20" />
+   <ascii name="grip marker" offset="0x20" size="0x20" />
+   <ascii name="hand marker" offset="0x40" size="0x20" />
+   <float32 name="right yaw per frame" offset="0x60" />
+   <float32 name="left yaw per frame" offset="0x64" />
+   <uint16 name="right frame count" offset="0x68" />
+   <uint16 name="left frame count" offset="0x6A" />
+   <float32 name="down pitch per frame" offset="0x6C" />
+   <float32 name="up pitch per frame" offset="0x70" />
+   <uint16 name="down pitch frame count" offset="0x74" />
+   <uint16 name="up pitch frame count" offset="0x76" />
+   <tagblock name="animations" offset="0x98" elementSize="0x2">
+    <int16 name="animation" offset="0x0" />
+   </tagblock>
+   <tagblock name="ik point" offset="0xA4" elementSize="0x40">
+    <ascii name="marker" offset="0x0" size="0x20" />
+    <ascii name="attach to marker" offset="0x20" size="0x20" />
+   </tagblock>
+   <tagblock name="weapon types" offset="0xB0" elementSize="0x3C">
+    <ascii name="label" offset="0x0" size="0x20" />
+    <tagblock name="animations" offset="0x30" elementSize="0x2">
+     <int16 name="animation" offset="0x0" />
+    </tagblock>
+   </tagblock>
+  </tagblock>
+ </tagblock>
+ <tagblock name="weapons" offset="0x18" elementSize="0x1C">
+  <tagblock name="animations" offset="0x10" elementSize="0x2">
+   <int16 name="animation" offset="0x0" />
+  </tagblock>
+ </tagblock>
+ <tagblock name="vehicles" offset="0x24" elementSize="0x74">
+  <float32 name="right yaw per frame" offset="0x0" />
+  <float32 name="left yaw per frame" offset="0x4" />
+  <uint16 name="right frame count" offset="0x8" />
+  <uint16 name="left frame count" offset="0xA" />
+  <float32 name="down pitch per frame" offset="0xC" />
+  <float32 name="up pitch per frame" offset="0x10" />
+  <uint16 name="down pitch frame count" offset="0x14" />
+  <uint16 name="up pitch frame count" offset="0x16" />
+  <tagblock name="animations" offset="0x5C" elementSize="0x2">
+   <int16 name="animation" offset="0x0" />
+  </tagblock>
+  <tagblock name="suspension animations" offset="0x68" elementSize="0x14">
+   <int16 name="mass point index" offset="0x0" />
+   <int16 name="animation" offset="0x2" />
+   <float32 name="full extension ground depth" offset="0x4" />
+   <float32 name="full compression ground depth" offset="0x8" />
+  </tagblock>
+ </tagblock>
+ <tagblock name="devices" offset="0x30" elementSize="0x60">
+  <tagblock name="animations" offset="0x54" elementSize="0x2">
+   <int16 name="animation" offset="0x0" />
+  </tagblock>
+ </tagblock>
+ <tagblock name="unit damage" offset="0x3C" elementSize="0x2">
+  <int16 name="animation" offset="0x0" />
+ </tagblock>
+ <tagblock name="first person weapons" offset="0x48" elementSize="0x1C">
+  <tagblock name="animations" offset="0x10" elementSize="0x2">
+   <int16 name="animation" offset="0x0" />
+  </tagblock>
+ </tagblock>
+ <tagblock name="sound references" offset="0x54" elementSize="0x14">
+  <tagref name="sound" offset="0x0" />
+ </tagblock>
+ <float32 name="limp body node radius" offset="0x60" />
+ <flags16 name="flags" offset="0x64">
+  <bit name="compress all animations" index="0" />
+  <bit name="force idle compression" index="1" />
+ </flags16>
+ <tagblock name="nodes" offset="0x68" elementSize="0x40">
+  <ascii name="name" offset="0x0" size="0x20" />
+  <int16 name="next sibling node index" offset="0x20" />
+  <int16 name="first child node index" offset="0x22" />
+  <int16 name="parent node index" offset="0x24" />
+  <flags32 name="node joint flags" offset="0x28">
+   <bit name="ball socket" index="0" />
+   <bit name="hinge" index="1" />
+   <bit name="no movement" index="2" />
+  </flags32>
+  <vector3 name="base vector" offset="0x2C" />
+  <float32 name="vector range" offset="0x38" />
+ </tagblock>
+ <tagblock name="animations" offset="0x74" elementSize="0xB4">
+  <ascii name="name" offset="0x0" size="0x20" />
+  <enum16 name="type" offset="0x20">
+   <option name="base" value="0x0" />
+   <option name="overlay" value="0x1" />
+   <option name="replacement" value="0x2" />
+  </enum16>
+  <uint16 name="frame count" offset="0x22" />
+  <uint16 name="frame size" offset="0x24" />
+  <enum16 name="frame info type" offset="0x26">
+   <option name="none" value="0x0" />
+   <option name="dx dy" value="0x1" />
+   <option name="dx dy dyaw" value="0x2" />
+   <option name="dx dy dz dyaw" value="0x3" />
+  </enum16>
+  <int32 name="node list checksum" offset="0x28" />
+  <uint16 name="node count" offset="0x2C" />
+  <int16 name="loop frame index" offset="0x2E" />
+  <float32 name="weight" offset="0x30" />
+  <int16 name="key frame index" offset="0x34" />
+  <int16 name="second key frame index" offset="0x36" />
+  <int16 name="next animation" offset="0x38" />
+  <flags16 name="flags" offset="0x3A">
+   <bit name="compressed data" index="0" />
+   <bit name="world relative" index="1" />
+   <bit name="25hz pal" index="2" />
+  </flags16>
+  <int16 name="sound" offset="0x3C" />
+  <int16 name="sound frame index" offset="0x3E" />
+  <int8 name="left foot frame index" offset="0x40" />
+  <int8 name="right foot frame index" offset="0x41" />
+  <uint16 name="main animation index" offset="0x42" />
+  <float32 name="relative weight" offset="0x44" />
+  <dataref name="frame info" offset="0x48" />
+  <uint32 name="node transform flag data 0" offset="0x5C" />
+  <uint32 name="node transform flag data 1" offset="0x60" />
+  <uint32 name="node rotation flag data 0" offset="0x6C" />
+  <uint32 name="node rotation flag data 1" offset="0x70" />
+  <uint32 name="node scale flag data 0" offset="0x7C" />
+  <uint32 name="node scale flag data 1" offset="0x80" />
+  <uint32 name="offset to compressed data" offset="0x88" />
+  <dataref name="default data" offset="0x8C" />
+  <dataref name="frame data" offset="0xA0" />
+ </tagblock>
+</plugin>

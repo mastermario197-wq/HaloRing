@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8"?>
+<plugin game="Halo1MCC" baseSize="0x1AC">
+	<!-- generated from Invader's definitions by converter\tools\invader2assembly.py -->
+ <tagblock name="sounds" offset="0xF8" elementSize="0x10">
+  <tagref name="sound" offset="0x0" />
+ </tagblock>
+ <tagblock name="camera" offset="0x104" elementSize="0x10">
+  <tagref name="default unit camera track" offset="0x0" />
+ </tagblock>
+ <tagblock name="player control" offset="0x110" elementSize="0x80">
+  <float32 name="magnetism friction" offset="0x0" />
+  <float32 name="magnetism adhesion" offset="0x4" />
+  <float32 name="inconsequential target scale" offset="0x8" />
+  <float32 name="look acceleration time" offset="0x40" />
+  <float32 name="look acceleration scale" offset="0x44" />
+  <float32 name="look peg threshold" offset="0x48" />
+  <float32 name="look default pitch rate" offset="0x4C" />
+  <float32 name="look default yaw rate" offset="0x50" />
+  <float32 name="look autolevelling scale" offset="0x54" />
+  <int16 name="minimum weapon swap ticks" offset="0x6C" />
+  <int16 name="minimum autolevelling ticks" offset="0x6E" />
+  <float32 name="minimum angle for vehicle flipping" offset="0x70" />
+  <tagblock name="look function" offset="0x74" elementSize="0x4">
+   <float32 name="scale" offset="0x0" />
+  </tagblock>
+ </tagblock>
+ <tagblock name="difficulty" offset="0x11C" elementSize="0x284">
+  <float32 name="easy enemy damage" offset="0x0" />
+  <float32 name="normal enemy damage" offset="0x4" />
+  <float32 name="hard enemy damage" offset="0x8" />
+  <float32 name="imposs enemy damage" offset="0xC" />
+  <float32 name="easy enemy vitality" offset="0x10" />
+  <float32 name="normal enemy vitality" offset="0x14" />
+  <float32 name="hard enemy vitality" offset="0x18" />
+  <float32 name="imposs enemy vitality" offset="0x1C" />
+  <float32 name="easy enemy shield" offset="0x20" />
+  <float32 name="normal enemy shield" offset="0x24" />
+  <float32 name="hard enemy shield" offset="0x28" />
+  <float32 name="imposs enemy shield" offset="0x2C" />
+  <float32 name="easy enemy recharge" offset="0x30" />
+  <float32 name="normal enemy recharge" offset="0x34" />
+  <float32 name="hard enemy recharge" offset="0x38" />
+  <float32 name="imposs enemy recharge" offset="0x3C" />
+  <float32 name="easy friend damage" offset="0x40" />
+  <float32 name="normal friend damage" offset="0x44" />
+  <float32 name="hard friend damage" offset="0x48" />
+  <float32 name="imposs friend damage" offset="0x4C" />
+  <float32 name="easy friend vitality" offset="0x50" />
+  <float32 name="normal friend vitality" offset="0x54" />
+  <float32 name="hard friend vitality" offset="0x58" />
+  <float32 name="imposs friend vitality" offset="0x5C" />
+  <float32 name="easy friend shield" offset="0x60" />
+  <float32 name="normal friend shield" offset="0x64" />
+  <float32 name="hard friend shield" offset="0x68" />
+  <float32 name="imposs friend shield" offset="0x6C" />
+  <float32 name="easy friend recharge" offset="0x70" />
+  <float32 name="normal friend recharge" offset="0x74" />
+  <float32 name="hard friend recharge" offset="0x78" />
+  <float32 name="imposs friend recharge" offset="0x7C" />
+  <float32 name="easy infection forms" offset="0x80" />
+  <float32 name="normal infection forms" offset="0x84" />
+  <float32 name="hard infection forms" offset="0x88" />
+  <float32 name="imposs infection forms" offset="0x8C" />
+  <float32 name="easy rate of fire" offset="0xA0" />
+  <float32 name="normal rate of fire" offset="0xA4" />
+  <float32 name="hard rate of fire" offset="0xA8" />
+  <float32 name="imposs rate of fire" offset="0xAC" />
+  <float32 name="easy projectile error" offset="0xB0" />
+  <float32 name="normal projectile error" offset="0xB4" />
+  <float32 name="hard projectile error" offset="0xB8" />
+  <float32 name="imposs projectile error" offset="0xBC" />
+  <float32 name="easy burst error" offset="0xC0" />
+  <float32 name="normal burst error" offset="0xC4" />
+  <float32 name="hard burst error" offset="0xC8" />
+  <float32 name="imposs burst error" offset="0xCC" />
+  <float32 name="easy new target delay" offset="0xD0" />
+  <float32 name="normal new target delay" offset="0xD4" />
+  <float32 name="hard new target delay" offset="0xD8" />
+  <float32 name="imposs new target delay" offset="0xDC" />
+  <float32 name="easy burst separation" offset="0xE0" />
+  <float32 name="normal burst separation" offset="0xE4" />
+  <float32 name="hard burst separation" offset="0xE8" />
+  <float32 name="imposs burst separation" offset="0xEC" />
+  <float32 name="easy target tracking" offset="0xF0" />
+  <float32 name="normal target tracking" offset="0xF4" />
+  <float32 name="hard target tracking" offset="0xF8" />
+  <float32 name="imposs target tracking" offset="0xFC" />
+  <float32 name="easy target leading" offset="0x100" />
+  <float32 name="normal target leading" offset="0x104" />
+  <float32 name="hard target leading" offset="0x108" />
+  <float32 name="imposs target leading" offset="0x10C" />
+  <float32 name="easy overcharge chance" offset="0x110" />
+  <float32 name="normal overcharge chance" offset="0x114" />
+  <float32 name="hard overcharge chance" offset="0x118" />
+  <float32 name="imposs overcharge chance" offset="0x11C" />
+  <float32 name="easy special fire delay" offset="0x120" />
+  <float32 name="normal special fire delay" offset="0x124" />
+  <float32 name="hard special fire delay" offset="0x128" />
+  <float32 name="imposs special fire delay" offset="0x12C" />
+  <float32 name="easy guidance vs player" offset="0x130" />
+  <float32 name="normal guidance vs player" offset="0x134" />
+  <float32 name="hard guidance vs player" offset="0x138" />
+  <float32 name="imposs guidance vs player" offset="0x13C" />
+  <float32 name="easy melee delay base" offset="0x140" />
+  <float32 name="normal melee delay base" offset="0x144" />
+  <float32 name="hard melee delay base" offset="0x148" />
+  <float32 name="imposs melee delay base" offset="0x14C" />
+  <float32 name="easy melee delay scale" offset="0x150" />
+  <float32 name="normal melee delay scale" offset="0x154" />
+  <float32 name="hard melee delay scale" offset="0x158" />
+  <float32 name="imposs melee delay scale" offset="0x15C" />
+  <float32 name="easy grenade chance scale" offset="0x170" />
+  <float32 name="normal grenade chance scale" offset="0x174" />
+  <float32 name="hard grenade chance scale" offset="0x178" />
+  <float32 name="imposs grenade chance scale" offset="0x17C" />
+  <float32 name="easy grenade timer scale" offset="0x180" />
+  <float32 name="normal grenade timer scale" offset="0x184" />
+  <float32 name="hard grenade timer scale" offset="0x188" />
+  <float32 name="imposs grenade timer scale" offset="0x18C" />
+  <float32 name="easy major upgrade" offset="0x1C0" />
+  <float32 name="normal major upgrade" offset="0x1C4" />
+  <float32 name="hard major upgrade" offset="0x1C8" />
+  <float32 name="imposs major upgrade" offset="0x1CC" />
+  <float32 name="easy major upgrade 1" offset="0x1D0" />
+  <float32 name="normal major upgrade 1" offset="0x1D4" />
+  <float32 name="hard major upgrade 1" offset="0x1D8" />
+  <float32 name="imposs major upgrade 1" offset="0x1DC" />
+  <float32 name="easy major upgrade 2" offset="0x1E0" />
+  <float32 name="normal major upgrade 2" offset="0x1E4" />
+  <float32 name="hard major upgrade 2" offset="0x1E8" />
+  <float32 name="imposs major upgrade 2" offset="0x1EC" />
+ </tagblock>
+ <tagblock name="grenades" offset="0x128" elementSize="0x44">
+  <int16 name="maximum count" offset="0x0" />
+  <int16 name="mp spawn default" offset="0x2" />
+  <tagref name="throwing effect" offset="0x4" />
+  <tagref name="hud interface" offset="0x14" />
+  <tagref name="equipment" offset="0x24" />
+  <tagref name="projectile" offset="0x34" />
+ </tagblock>
+ <tagblock name="rasterizer data" offset="0x134" elementSize="0x1AC">
+  <tagref name="distance attenuation" offset="0x0" />
+  <tagref name="vector normalization" offset="0x10" />
+  <tagref name="atmospheric fog density" offset="0x20" />
+  <tagref name="planar fog density" offset="0x30" />
+  <tagref name="linear corner fade" offset="0x40" />
+  <tagref name="active camouflage distortion" offset="0x50" />
+  <tagref name="glow" offset="0x60" />
+  <tagref name="default 2d" offset="0xAC" />
+  <tagref name="default 3d" offset="0xBC" />
+  <tagref name="default cube map" offset="0xCC" />
+  <tagref name="test 0" offset="0xDC" />
+  <tagref name="test 1" offset="0xEC" />
+  <tagref name="test 2" offset="0xFC" />
+  <tagref name="test 3" offset="0x10C" />
+  <tagref name="video scanline map" offset="0x11C" />
+  <tagref name="video noise map" offset="0x12C" />
+  <flags16 name="flags" offset="0x170">
+   <bit name="tint edge density" index="0" />
+  </flags16>
+  <float32 name="refraction amount" offset="0x174" />
+  <float32 name="distance falloff" offset="0x178" />
+  <vector3 name="tint color" offset="0x17C" />
+  <float32 name="hyper stealth refraction" offset="0x188" />
+  <float32 name="hyper stealth distance falloff" offset="0x18C" />
+  <vector3 name="hyper stealth tint color" offset="0x190" />
+  <tagref name="distance attenuation 2d" offset="0x19C" />
+ </tagblock>
+ <tagblock name="interface bitmaps" offset="0x140" elementSize="0x130">
+  <tagref name="font system" offset="0x0" />
+  <tagref name="font terminal" offset="0x10" />
+  <tagref name="screen color table" offset="0x20" />
+  <tagref name="hud color table" offset="0x30" />
+  <tagref name="editor color table" offset="0x40" />
+  <tagref name="dialog color table" offset="0x50" />
+  <tagref name="hud globals" offset="0x60" />
+  <tagref name="motion sensor sweep bitmap" offset="0x70" />
+  <tagref name="motion sensor sweep bitmap mask" offset="0x80" />
+  <tagref name="multiplayer hud bitmap" offset="0x90" />
+  <tagref name="localization" offset="0xA0" />
+  <tagref name="hud digits definition" offset="0xB0" />
+  <tagref name="motion sensor blip bitmap" offset="0xC0" />
+  <tagref name="interface goo map1" offset="0xD0" />
+  <tagref name="interface goo map2" offset="0xE0" />
+  <tagref name="interface goo map3" offset="0xF0" />
+ </tagblock>
+ <tagblock name="weapon list" offset="0x14C" elementSize="0x10">
+  <tagref name="weapon" offset="0x0" />
+ </tagblock>
+ <tagblock name="cheat powerups" offset="0x158" elementSize="0x10">
+  <tagref name="powerup" offset="0x0" />
+ </tagblock>
+ <tagblock name="multiplayer information" offset="0x164" elementSize="0xA0">
+  <tagref name="flag" offset="0x0" />
+  <tagref name="unit" offset="0x10" />
+  <tagblock name="vehicles" offset="0x20" elementSize="0x10">
+   <tagref name="vehicle" offset="0x0" />
+  </tagblock>
+  <tagref name="hill shader" offset="0x2C" />
+  <tagref name="flag shader" offset="0x3C" />
+  <tagref name="ball" offset="0x4C" />
+  <tagblock name="sounds" offset="0x5C" elementSize="0x10">
+   <tagref name="sound" offset="0x0" />
+  </tagblock>
+ </tagblock>
+ <tagblock name="player information" offset="0x170" elementSize="0xF4">
+  <tagref name="unit" offset="0x0" />
+  <float32 name="walking speed" offset="0x2C" />
+  <float32 name="double speed multiplier" offset="0x30" />
+  <float32 name="run forward" offset="0x34" />
+  <float32 name="run backward" offset="0x38" />
+  <float32 name="run sideways" offset="0x3C" />
+  <float32 name="run acceleration" offset="0x40" />
+  <float32 name="sneak forward" offset="0x44" />
+  <float32 name="sneak backward" offset="0x48" />
+  <float32 name="sneak sideways" offset="0x4C" />
+  <float32 name="sneak acceleration" offset="0x50" />
+  <float32 name="airborne acceleration" offset="0x54" />
+  <float32 name="speed multiplier" offset="0x58" />
+  <vector3 name="grenade origin" offset="0x68" />
+  <float32 name="stun movement penalty" offset="0x80" />
+  <float32 name="stun turning penalty" offset="0x84" />
+  <float32 name="stun jumping penalty" offset="0x88" />
+  <float32 name="minimum stun time" offset="0x8C" />
+  <float32 name="maximum stun time" offset="0x90" />
+  <rangef name="first person idle time" offset="0x9C" />
+  <float32 name="first person skip fraction" offset="0xA4" />
+  <tagref name="coop respawn effect" offset="0xB8" />
+ </tagblock>
+ <tagblock name="first person interface" offset="0x17C" elementSize="0xC0">
+  <tagref name="first person hands" offset="0x0" />
+  <tagref name="base bitmap" offset="0x10" />
+  <tagref name="shield meter" offset="0x20" />
+  <point16 name="shield meter origin" offset="0x30" />
+  <tagref name="body meter" offset="0x34" />
+  <point16 name="body meter origin" offset="0x44" />
+  <tagref name="night vision on effect" offset="0x48" />
+  <tagref name="night vision off effect" offset="0x58" />
+ </tagblock>
+ <tagblock name="falling damage" offset="0x188" elementSize="0x98">
+  <rangef name="harmful falling distance" offset="0x8" />
+  <tagref name="falling damage" offset="0x10" />
+  <float32 name="maximum falling distance" offset="0x28" />
+  <tagref name="distance damage" offset="0x2C" />
+  <tagref name="vehicle environment collision damage" offset="0x3C" />
+  <tagref name="vehicle killed unit damage" offset="0x4C" />
+  <tagref name="vehicle collision damage" offset="0x5C" />
+  <tagref name="flaming death damage" offset="0x6C" />
+  <float32 name="maximum falling velocity" offset="0x8C" />
+  <rangef name="harmful falling velocity" offset="0x90" />
+ </tagblock>
+ <tagblock name="materials" offset="0x194" elementSize="0x374">
+  <float32 name="ground friction scale" offset="0x94" />
+  <float32 name="ground friction normal k1 scale" offset="0x98" />
+  <float32 name="ground friction normal k0 scale" offset="0x9C" />
+  <float32 name="ground depth scale" offset="0xA0" />
+  <float32 name="ground damp fraction scale" offset="0xA4" />
+  <float32 name="maximum vitality" offset="0x2D4" />
+  <tagref name="effect" offset="0x2E4" />
+  <tagref name="sound" offset="0x2F4" />
+  <tagblock name="particle effects" offset="0x31C" elementSize="0x80">
+   <tagref name="particle type" offset="0x0" />
+   <flags32 name="flags" offset="0x10">
+    <bit name="interpolate color in hsv" index="0" />
+    <bit name="more colors" index="1" />
+   </flags32>
+   <float32 name="density" offset="0x14" />
+   <rangef name="velocity scale" offset="0x18" />
+   <rangef name="angular velocity" offset="0x24" />
+   <rangef name="radius" offset="0x34" />
+   <vector4 name="tint lower bound" offset="0x44" />
+   <vector4 name="tint upper bound" offset="0x54" />
+  </tagblock>
+  <tagref name="melee hit sound" offset="0x364" />
+ </tagblock>
+ <tagblock name="playlist members" offset="0x1A0" elementSize="0x94">
+  <ascii name="map name" offset="0x0" size="0x20" />
+  <ascii name="game variant" offset="0x20" size="0x20" />
+  <int32 name="minimum experience" offset="0x40" />
+  <int32 name="maximum experience" offset="0x44" />
+  <int32 name="minimum player count" offset="0x48" />
+  <int32 name="maximum player count" offset="0x4C" />
+  <int32 name="rating" offset="0x50" />
+ </tagblock>
+</plugin>

@@ -1,0 +1,60 @@
+Tools and libraries used by HaloRing
+=====================================
+
+H2Convert.exe (this folder) reads your Master Chief Collection's maps and builds the mod's data.
+It uses:
+- Reclaimer (Halo map reading), GPL-3.0: https://github.com/Gravemind2401/Reclaimer
+  Because of that, H2Convert is GPL-3.0 too; its source is in the "source" folder next to this
+  file, with our changes to Reclaimer as a patch (source\reclaimer_patch).
+- BCnEncoder.Net (texture compression), MIT: https://github.com/Nominom/BCnEncoder.NET
+- Concentus (Opus audio decoding, for the Master Chief Collection's Halo 2 sounds), BSD-3-Clause:
+  https://github.com/lostromb/concentus
+- libvorbis / libogg (Xiph.Org; tools\libvorbis.dll, the Windows build shipped with vgmstream),
+  BSD-3-Clause: https://xiph.org/vorbis/ and https://github.com/vgmstream/vgmstream. Decodes Halo 3's,
+  ODST's and Reach's FMOD sounds exactly (multichannel ones included).
+- vgmstream (tools\vgmstream\, its Windows release unchanged), ISC licence (tools\vgmstream\COPYING):
+  https://github.com/vgmstream/vgmstream. Decodes Halo 4's Wwise sounds. The libraries its release
+  ships with it, unchanged: FFmpeg (LGPL-2.1, https://ffmpeg.org), mpg123 (LGPL-2.1,
+  https://www.mpg123.de), CELT and Speex (BSD, https://xiph.org), libvorbis (BSD-3-Clause).
+- NVorbis (Vorbis decoding, the fallback when libvorbis.dll is missing), MIT:
+  https://github.com/NVorbis/NVorbis
+- The Vorbis setup headers those FMOD banks refer to by checksum (VorbisSetups.cs) were made with
+  libvorbis's encoder (Xiph.Org, BSD-3-Clause, https://xiph.org/vorbis/), the way python-fsb5 (HearthSim,
+  MIT, https://github.com/HearthSim/python-fsb5) rebuilds them.
+- The menu click step ("H2Convert menusound") reads MCC's Unreal pak and both games' Wwise sound banks;
+  the bank layout is as documented by the Wwise modding community (wwiser by bnnm:
+  https://github.com/bnnm/wwiser) and Unreal's pak format by the UE modding community.
+- Halo 2's menu music is WMA (from the Vista version, in MCC's sounds files); it is decoded with
+  Windows' own WMA decoder (Media Foundation). Windows "N" editions need the Media Feature Pack for it.
+- plugins_mcc\*.xml: Halo 2 MCC tag layouts from Assembly (XboxChaos), GPL-3.0:
+  https://github.com/XboxChaos/Assembly
+- plugins_h1mcc\*.xml: Halo CE MCC tag layouts: Assembly's Halo1MCC plugins, plus antr, matg and coll
+  generated from Invader's Halo CE tag definitions (SnowyMouse), GPL-3.0:
+  https://github.com/SnowyMouse/invader
+- plugins_h3mcc, plugins_odstmcc, plugins_reachmcc\*.xml: Halo 3, Halo 3: ODST and Halo: Reach MCC tag
+  layouts from Assembly (XboxChaos), GPL-3.0; gaps filled from Assembly's Xbox 360 layouts (each
+  folder's from_xbox\LIST.txt names those): https://github.com/XboxChaos/Assembly
+- TagTool (TheGuardians), GPL-3.0: https://github.com/TheGuardians/TagTool
+  Halo: Reach's curve animation codec is ported from its CurveCodec.cs (credit Bonobo); the Halo 3 /
+  Reach animation resource layouts follow its ModelAnimationTagResource definitions.
+- Halo: Combat Evolved's transparent shaders (on-gun displays, gauges, the Needler's needles) follow
+  OpenCE, the community's rebuilt Halo CE source: https://github.com/OpenCommunityEdition/OpenCE
+- plugins\*.xml: Halo 2 tag layout definitions from the Halo 2 PC modding community (Assembly-format
+  plugins as shipped with Project Cartographer).
+- The title screen step ("H2Convert title") reads Elden Ring's archives through me3's cache of
+  decrypted indexes and unpacks/repacks with Elden Ring's own Oodle library (oo2core_6_win64.dll, from
+  your game folder, not included). The archive, DCX and TPF formats are as documented by the Souls
+  modding community (SoulsFormats, WitchyBND, UXM).
+- halo_ring_logo.png: the HALO RING logo, drawn for this mod (letter shapes made in code, in the style
+  of Halo 2's logo; its colours were sampled from Halo 2's logo).
+
+halomod_rs.dll (the mod) uses:
+- fromsoftware-rs (Elden Ring game structures): https://github.com/vswarte/fromsoftware-rs
+- hudhook (DirectX 12 overlay), MIT: https://github.com/veeenu/hudhook
+- retour (function hooks), BSD-2-Clause: https://github.com/Hpmason/retour-rs
+- windows-rs (Windows APIs), MIT/Apache-2.0: https://github.com/microsoft/windows-rs
+- Halo 2's first-person behaviour (sway, idle poses, ammo displays) follows the community's Halo 2
+  decompilation research (halo2-decompiled).
+
+Loader (not included, download it separately):
+- me3: https://github.com/garyttierney/me3

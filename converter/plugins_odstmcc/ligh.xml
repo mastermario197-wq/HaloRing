@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<plugin game="ODST" baseSize="0x94">
+	<!-- Automatically generated plugin -->
+	<revisions>
+		<revision author="Assembly" version="1">Generated plugin from scratch.</revision>
+		<revision author="Lord Zedd" version="2">Standardizing</revision>
+		<revision author="Lehvak" version="3">Mapped Bit 7</revision>
+	</revisions>
+	<flags32 name="Flags" offset="0x0" visible="true">
+		<bit name="Allow Shadows And Gels" index="0" />
+		<bit name="Shadow Casting" index="1" tooltip="turns on shadow casting" />
+		<bit name="Render First Person Only" index="2" tooltip="only render when camera is 1st person" />
+		<bit name="Render Third Person Only" index="3" tooltip="don't render when camera is 3rd person" />
+		<bit name="Dont Render Splitscreen" index="4" tooltip="no rendering this light in splitscreen mode" />
+		<bit name="Render While Active Camo" index="5" tooltip="keep rendering this light when the attached player goes camo" />
+		<bit name="Render In Multiplayer Override" index="6" tooltip="overrides game settings that disable dynamic lights" />
+		<bit name="Move To Camera In First Person" index="7" tooltip="moves the light to match the camera" />
+		<bit name="Never Priority Cull" index="8" tooltip="never cull this light because of low priority" />
+		<bit name="Affected By Game Can Use Flashlights" index="9" />
+		<bit name="Screenspace Specular Lighting" index="10" tooltip="uses expensive specular lighting on screenspace lights" />
+		<bit name="Always On For Weapon" index="11" tooltip="even it is dropped" />
+		<bit name="Bit 12" index="12" />
+		<bit name="Bit 13" index="13" />
+		<bit name="Bit 14" index="14" />
+		<bit name="Bit 15" index="15" />
+		<bit name="Bit 16" index="16" />
+		<bit name="Bit 17" index="17" />
+		<bit name="Bit 18" index="18" />
+		<bit name="Bit 19" index="19" />
+		<bit name="Bit 20" index="20" />
+		<bit name="Bit 21" index="21" />
+		<bit name="Bit 22" index="22" />
+		<bit name="Bit 23" index="23" />
+		<bit name="Bit 24" index="24" />
+		<bit name="Bit 25" index="25" />
+		<bit name="Bit 26" index="26" />
+		<bit name="Bit 27" index="27" />
+		<bit name="Bit 28" index="28" />
+		<bit name="Bit 29" index="29" />
+		<bit name="Bit 30" index="30" />
+		<bit name="Bit 31" index="31" />
+	</flags32>
+	<enum16 name="Type" offset="0x4" visible="true">
+		<option name="Sphere" value="0x0" />
+		<option name="Projective" value="0x1" />
+	</enum16>
+	<int16 name="Unknown" offset="0x6" visible="false" />
+	<comment title="Sphere Light">default shape parameters for spherical lights</comment>
+	<float32 name="Radius" offset="0x8" visible="true" tooltip="the radius at which illumination falls off to zero" />
+	<comment title="Frustum Light">default shape parameters for frustum lights (orthogonal, projective or pyramid types)</comment>
+	<float32 name="Near Width" offset="0xC" visible="true" tooltip="width of the frustum light at its near plane" />
+	<float32 name="Height Stretch" offset="0x10" visible="true" tooltip="how much the gel is stretched vertically (0.0 or 1.0 = aspect ratio same as gel)" />
+	<float32 name="Field Of View" offset="0x14" visible="true" tooltip="horizontal angle that the frustum light covers (0.0 = no spread, a parallel beam)" />
+	<comment title="Color Change" />
+	<stringid name="Input Variable" offset="0x18" visible="true" />
+	<stringid name="Range Variable" offset="0x1C" visible="true" />
+	<enum16 name="Output Modifier" offset="0x20" visible="true">
+		<option name="None" value="0x0" />
+		<option name="Plus" value="0x1" />
+		<option name="Times" value="0x2" />
+	</enum16>
+	<int16 name="Unknown" offset="0x22" visible="false" />
+	<stringid name="Output Modifier Input" offset="0x24" visible="true" />
+	<dataref name="Function" offset="0x28" visible="true" />
+	<comment title="Intensity" />
+	<stringid name="Input Variable" offset="0x3C" visible="true" />
+	<stringid name="Range Variable" offset="0x40" visible="true" />
+	<enum16 name="Output Modifier" offset="0x44" visible="true">
+		<option name="None" value="0x0" />
+		<option name="Plus" value="0x1" />
+		<option name="Times" value="0x2" />
+	</enum16>
+	<int16 name="Unknown" offset="0x46" visible="false" />
+	<stringid name="Output Modifier Input" offset="0x48" visible="true" />
+	<dataref name="Function" offset="0x4C" visible="true" />
+	<comment title="Gel" />
+	<tagRef name="Gel Map" offset="0x60" visible="true" />
+	<float32 name="Unknown" offset="0x70" visible="false" />
+	<float32 name="Unknown" offset="0x74" visible="false" />
+	<float32 name="Unknown" offset="0x78" visible="false" />
+	<float32 name="Unknown" offset="0x7C" visible="false" />
+	<int8 name="Unknown" offset="0x80" visible="false" />
+	<int8 name="Unknown" offset="0x81" visible="false" />
+	<int8 name="Unknown" offset="0x82" visible="false" />
+	<int8 name="Unknown" offset="0x83" visible="false" />
+	<tagRef name="Lens Flare" offset="0x84" visible="true" />
+</plugin>

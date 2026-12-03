@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<plugin game="Halo4" baseSize="0xC">
+	<revisions>
+		<revision author="Lord Zedd" version="1">Portin without generation</revision>
+	</revisions>
+	<tagblock name="Specializations" offset="0x0" visible="true" elementSize="0x3C">
+		<stringid name="Name" offset="0x0" visible="true" />
+		<stringid name="Description" offset="0x4" visible="true" />
+		<int8 name="Unknown" offset="0x8" visible="true" />
+		<int8 name="Unknown" offset="0x9" visible="true" />
+		<int8 name="Unknown" offset="0xA" visible="true" />
+		<int8 name="Unknown" offset="0xB" visible="true" />
+		<stringid name="Preview Foreground Emblem" offset="0xC" visible="true" />
+		<stringid name="Preview Background Emblem" offset="0x10" visible="true" />
+		<stringid name="Preview Helmet" offset="0x14" visible="true" />
+		<stringid name="Preview Chest" offset="0x18" visible="true" />
+		<stringid name="Preview Left Shoulder" offset="0x1C" visible="true" />
+		<stringid name="Preview Right Shoulder" offset="0x20" visible="true" />
+		<stringid name="Preview Forearms" offset="0x24" visible="true" />
+		<stringid name="Preview Legs" offset="0x28" visible="true" />
+		<stringid name="Preview Visor" offset="0x2C" visible="true" />
+		<tagblock name="Ranks" offset="0x30" visible="true" elementSize="0x1C">
+			<int32 name="XP Required" offset="0x0" visible="true" />
+			<stringid name="Name" offset="0x4" visible="true" />
+			<int16 name="Icon?" offset="0x8" visible="true" />
+			<int16 name="Unknown" offset="0xA" visible="false" />
+			<float32 name="Unknown" offset="0xC" visible="false" />
+			<tagblock name="Unknown" offset="0x10" visible="false" elementSize="0x4">
+				<int32 name="Unknown" offset="0x0" visible="false" />
+			</tagblock>
+		</tagblock>
+	</tagblock>
+</plugin>

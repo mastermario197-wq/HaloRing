@@ -1,0 +1,10 @@
+The HALO RING title screen goes here: Setup builds menu\hi and menu\low_common.tpf.dcx from your own
+Elden Ring (me3 loads this folder as a package). Delete the menu folder to get the ELDEN RING title back.
+sd\wem\48\485927883.wem is silence in place of Elden Ring's title music (the mod plays Halo 2's menu
+music there instead); delete it to hear Elden Ring's again.
+sd\enus\cs_main.bnk (made by Setup from your own Elden Ring and Master Chief Collection) is Elden Ring's
+main sound bank with the Master Chief Collection's menu select click in place of Elden Ring's; delete
+it for Elden Ring's click.
+msg\engus\menu*.msgbnd.dcx (made by Setup from your own Elden Ring) are Elden Ring's English menu texts
+with the graces as Halo 4's Cortana terminals: "TERMINAL ACTIVATED" in blue in place of "LOST GRACE
+DISCOVERED". Delete the msg folder for Elden Ring's texts.

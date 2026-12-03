@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<plugin game="Halo1MCC" baseSize="0x14C">
+	<!-- generated from Invader's definitions by converter\tools\invader2assembly.py -->
+ <flags16 name="shader flags" offset="0x0">
+  <bit name="simple parameterization" index="0" />
+  <bit name="ignore normals" index="1" />
+  <bit name="transparent lit" index="2" />
+ </flags16>
+ <enum16 name="detail level" offset="0x2">
+  <option name="high" value="0x0" />
+  <option name="medium" value="0x1" />
+  <option name="low" value="0x2" />
+  <option name="turd" value="0x3" />
+ </enum16>
+ <float32 name="power" offset="0x4" />
+ <vector3 name="color of emitted light" offset="0x8" />
+ <vector3 name="tint color" offset="0x14" />
+ <flags16 name="physics flags" offset="0x20">
+  <bit name="unused" index="0" />
+ </flags16>
+ <enum16 name="material type" offset="0x22">
+  <option name="dirt" value="0x0" />
+  <option name="sand" value="0x1" />
+  <option name="stone" value="0x2" />
+  <option name="snow" value="0x3" />
+  <option name="wood" value="0x4" />
+  <option name="metal hollow" value="0x5" />
+  <option name="metal thin" value="0x6" />
+  <option name="metal thick" value="0x7" />
+  <option name="rubber" value="0x8" />
+  <option name="glass" value="0x9" />
+  <option name="force field" value="0xA" />
+  <option name="grunt" value="0xB" />
+  <option name="hunter armor" value="0xC" />
+  <option name="hunter skin" value="0xD" />
+  <option name="elite" value="0xE" />
+  <option name="jackal" value="0xF" />
+  <option name="jackal energy shield" value="0x10" />
+  <option name="engineer skin" value="0x11" />
+  <option name="engineer force field" value="0x12" />
+  <option name="flood combat form" value="0x13" />
+  <option name="flood carrier form" value="0x14" />
+  <option name="cyborg armor" value="0x15" />
+  <option name="cyborg energy shield" value="0x16" />
+  <option name="human armor" value="0x17" />
+  <option name="human skin" value="0x18" />
+  <option name="sentinel" value="0x19" />
+  <option name="monitor" value="0x1A" />
+  <option name="plastic" value="0x1B" />
+  <option name="water" value="0x1C" />
+  <option name="leaves" value="0x1D" />
+  <option name="elite energy shield" value="0x1E" />
+  <option name="ice" value="0x1F" />
+  <option name="hunter shield" value="0x20" />
+ </enum16>
+ <uint16 name="shader type" offset="0x24" />
+ <enum16 name="intensity source" offset="0x2C">
+  <option name="none" value="0x0" />
+  <option name="a out" value="0x1" />
+  <option name="b out" value="0x2" />
+  <option name="c out" value="0x3" />
+  <option name="d out" value="0x4" />
+ </enum16>
+ <float32 name="intensity exponent" offset="0x30" />
+ <enum16 name="offset source" offset="0x34">
+  <option name="none" value="0x0" />
+  <option name="a out" value="0x1" />
+  <option name="b out" value="0x2" />
+  <option name="c out" value="0x3" />
+  <option name="d out" value="0x4" />
+ </enum16>
+ <float32 name="offset amount" offset="0x38" />
+ <float32 name="offset exponent" offset="0x3C" />
+ <float32 name="perpendicular brightness" offset="0x60" />
+ <vector3 name="perpendicular tint color" offset="0x64" />
+ <float32 name="parallel brightness" offset="0x70" />
+ <vector3 name="parallel tint color" offset="0x74" />
+ <enum16 name="tint color source" offset="0x80">
+  <option name="none" value="0x0" />
+  <option name="a" value="0x1" />
+  <option name="b" value="0x2" />
+  <option name="c" value="0x3" />
+  <option name="d" value="0x4" />
+ </enum16>
+ <float32 name="primary animation period" offset="0xC0" />
+ <vector3 name="primary animation direction" offset="0xC4" />
+ <float32 name="primary noise map scale" offset="0xD0" />
+ <tagref name="primary noise map" offset="0xD4" />
+ <float32 name="secondary animation period" offset="0x108" />
+ <vector3 name="secondary animation direction" offset="0x10C" />
+ <float32 name="secondary noise map scale" offset="0x118" />
+ <tagref name="secondary noise map" offset="0x11C" />
+</plugin>

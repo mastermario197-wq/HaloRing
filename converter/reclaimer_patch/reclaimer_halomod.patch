@@ -1,0 +1,236 @@
+diff --git a/Reclaimer.Blam/Blam/Halo1/GbxmodelTag.cs b/Reclaimer.Blam/Blam/Halo1/GbxmodelTag.cs
+index 40464482..54788e5f 100644
+--- a/Reclaimer.Blam/Blam/Halo1/GbxmodelTag.cs
++++ b/Reclaimer.Blam/Blam/Halo1/GbxmodelTag.cs
+@@ -92,6 +92,19 @@ namespace Reclaimer.Blam.Halo1
+ 
+             var materials = Halo1Common.GetMaterials(Shaders.Select(s => s.ShaderReference), reader).ToList();
+ 
++            // Which shader block entry each material is, and its permutation: one shader can be listed
++            // several times (the Assault Rifle's "numbers": permutation 0 = ones digit, 1 = tens).
++            for (var i = 0; i < materials.Count; i++)
++            {
++                if (materials[i] == null)
++                    continue;
++                if (!materials[i].CustomProperties.ContainsKey("shader_index"))
++                {
++                    materials[i].CustomProperties.Add("shader_index", i);
++                    materials[i].CustomProperties.Add("shader_permutation", (int)Shaders[i].Permutation);
++                }
++            }
++
+             if (Cache.CacheType == CacheType.Halo1Xbox)
+                 model.Meshes.AddRange(ReadXboxMeshes(reader, materials));
+             else
+@@ -453,5 +466,9 @@ namespace Reclaimer.Blam.Halo1
+     {
+         [Offset(0)]
+         public TagReference ShaderReference { get; set; }
++
++        /// <summary>The shader permutation this part draws with (numeric shaders: the digit place).</summary>
++        [Offset(16)]
++        public short Permutation { get; set; }
+     }
+ }
+diff --git a/Reclaimer.Blam/Blam/Halo1/Halo1Common.cs b/Reclaimer.Blam/Blam/Halo1/Halo1Common.cs
+index d9131f63..2a381d12 100644
+--- a/Reclaimer.Blam/Blam/Halo1/Halo1Common.cs
++++ b/Reclaimer.Blam/Blam/Halo1/Halo1Common.cs
+@@ -203,6 +203,7 @@ namespace Reclaimer.Blam.Halo1
+                 };
+ 
+                 material.CustomProperties.Add(BlamConstants.SourceTagPropertyName, shaderRef.Tag.TagName);
++                material.CustomProperties.Add("shader_class", shaderRef.Tag.ClassCode);
+                 PopulateTextureMappings(material, shaderRef, reader);
+ 
+                 yield return material;
+diff --git a/Reclaimer.Blam/Blam/Halo2/BitmapTag.cs b/Reclaimer.Blam/Blam/Halo2/BitmapTag.cs
+index e9cf0f93..4cd12a0a 100644
+--- a/Reclaimer.Blam/Blam/Halo2/BitmapTag.cs
++++ b/Reclaimer.Blam/Blam/Halo2/BitmapTag.cs
+@@ -102,6 +102,16 @@ namespace Reclaimer.Blam.Halo2
+                     Array.Copy(Properties.Resources.Halo2BumpPalette, indices[i] * 4, data, i * 4, 4);
+             }
+ 
++            //halomod: Vista A8Y8 is D3DFMT_A8L8, little endian: the luminance byte comes first, then alpha.
++            //The Y8A8 decoder reads alpha first, so swap each pair for PC maps (verified on the HUD shield
++            //meter: its horizontal fill ramp is the luminance channel the shield_test shader reads as B).
++            if (format == TextureFormat.A8Y8 && Cache.Metadata.Platform != CachePlatform.Xbox)
++            {
++                data = (byte[])data.Clone();
++                for (var i = 0; i + 1 < data.Length; i += 2)
++                    (data[i], data[i + 1]) = (data[i + 1], data[i]);
++            }
++
+             var props = new BitmapProperties(submap.Width, submap.Height, format, submap.BitmapType)
+             {
+                 ByteOrder = Cache.ByteOrder,
+@@ -116,7 +126,16 @@ namespace Reclaimer.Blam.Halo2
+                 props.VirtualWidth = (int)(Math.Ceiling(submap.Width / 16d) * 16d);
+                 props.VirtualHeight = submap.Height;
+ 
+-                if (submap.RegX > 0)
++                //halomod: RegX is usually just the registration point (often width/2), not row padding.
++                //Only widen rows when the data size says the rows really are padded, i.e. it matches
++                //neither the plain first mip nor the plain full mip chain.
++                var bpp = formatDescriptor.BitsPerPixel / 8;
++                long plainMip0 = (long)props.VirtualWidth * submap.Height * bpp, plainChain = 0;
++                for (int l = 0, mw = props.VirtualWidth, mh = submap.Height; l <= submap.MipmapCount; l++, mw = Math.Max(1, mw / 2), mh = Math.Max(1, mh / 2))
++                    plainChain += (long)mw * mh * bpp;
++                var plainLayout = data.Length == plainMip0 || data.Length == plainChain;
++
++                if (submap.RegX > 0 && !plainLayout)
+                 {
+                     var widthAdjust = (int)(Math.Ceiling(submap.RegX / 16d) * 16d);
+                     props.VirtualWidth += widthAdjust;
+diff --git a/Reclaimer.Blam/Blam/Halo2/Halo2Common.cs b/Reclaimer.Blam/Blam/Halo2/Halo2Common.cs
+index 764328d0..656ffbca 100644
+--- a/Reclaimer.Blam/Blam/Halo2/Halo2Common.cs
++++ b/Reclaimer.Blam/Blam/Halo2/Halo2Common.cs
+@@ -604,12 +604,15 @@ namespace Reclaimer.Blam.Halo2
+                     if (nodeMap.Length > 0)
+                     {
+                         var temp = blendIndices;
++                        // Rigid boned sections report 0 nodes per vertex but every vertex names one node
++                        // (halomod patch: the Needler's needles each follow their own node).
++                        var nodesPerVertex = section.GeometryClassification == GeometryClassification.RigidBoned ? 1 : section.NodesPerVertex;
+                         blendIndices = new UByte4
+                         {
+-                            X = section.NodesPerVertex > 0 ? nodeMap[temp.X] : byte.MinValue,
+-                            Y = section.NodesPerVertex > 1 ? nodeMap[temp.Y] : byte.MinValue,
+-                            Z = section.NodesPerVertex > 2 ? nodeMap[temp.Z] : byte.MinValue,
+-                            W = section.NodesPerVertex > 3 ? nodeMap[temp.W] : byte.MinValue,
++                            X = nodesPerVertex > 0 && temp.X < nodeMap.Length ? nodeMap[temp.X] : byte.MinValue,
++                            Y = nodesPerVertex > 1 && temp.Y < nodeMap.Length ? nodeMap[temp.Y] : byte.MinValue,
++                            Z = nodesPerVertex > 2 && temp.Z < nodeMap.Length ? nodeMap[temp.Z] : byte.MinValue,
++                            W = nodesPerVertex > 3 && temp.W < nodeMap.Length ? nodeMap[temp.W] : byte.MinValue,
+                         };
+                     }
+ 
+@@ -713,12 +716,15 @@ namespace Reclaimer.Blam.Halo2
+                     if (nodeMap.Length > 0)
+                     {
+                         var temp = blendIndices;
++                        // Rigid boned sections report 0 nodes per vertex but every vertex names one node
++                        // (halomod patch: the Needler's needles each follow their own node).
++                        var nodesPerVertex = section.GeometryClassification == GeometryClassification.RigidBoned ? 1 : section.NodesPerVertex;
+                         blendIndices = new UByte4
+                         {
+-                            X = section.NodesPerVertex > 0 ? nodeMap[temp.X] : byte.MinValue,
+-                            Y = section.NodesPerVertex > 1 ? nodeMap[temp.Y] : byte.MinValue,
+-                            Z = section.NodesPerVertex > 2 ? nodeMap[temp.Z] : byte.MinValue,
+-                            W = section.NodesPerVertex > 3 ? nodeMap[temp.W] : byte.MinValue,
++                            X = nodesPerVertex > 0 && temp.X < nodeMap.Length ? nodeMap[temp.X] : byte.MinValue,
++                            Y = nodesPerVertex > 1 && temp.Y < nodeMap.Length ? nodeMap[temp.Y] : byte.MinValue,
++                            Z = nodesPerVertex > 2 && temp.Z < nodeMap.Length ? nodeMap[temp.Z] : byte.MinValue,
++                            W = nodesPerVertex > 3 && temp.W < nodeMap.Length ? nodeMap[temp.W] : byte.MinValue,
+                         };
+                     }
+ 
+diff --git a/Reclaimer.Blam/Reclaimer.Blam.csproj b/Reclaimer.Blam/Reclaimer.Blam.csproj
+index b46f8e5a..36447477 100644
+--- a/Reclaimer.Blam/Reclaimer.Blam.csproj
++++ b/Reclaimer.Blam/Reclaimer.Blam.csproj
+@@ -4,7 +4,8 @@
+         <!-- cant use MSBuildProjectName because it can end up being something like "ProjectName_tmp" under certain build conditions -->
+         <ProjectName>$([System.IO.Path]::GetFileName($(MSBuildProjectDirectory)))</ProjectName>
+         <OutputType>Library</OutputType>
+-        <TargetFramework>net9.0-windows</TargetFramework>
++        <TargetFramework>net10.0-windows</TargetFramework>
++        <LangVersion>13</LangVersion>
+         <Nullable>disable</Nullable>
+         <SignAssembly>false</SignAssembly>
+         <Authors>Gravemind2401</Authors>
+diff --git a/Reclaimer.Blam/Resources/MccHalo3VertexBuffer.xml b/Reclaimer.Blam/Resources/MccHalo3VertexBuffer.xml
+index 90c0027b..79cbcdfc 100644
+--- a/Reclaimer.Blam/Resources/MccHalo3VertexBuffer.xml
++++ b/Reclaimer.Blam/Resources/MccHalo3VertexBuffer.xml
+@@ -22,6 +22,12 @@
+         <value stream="0" offset="0x24" type="UInt8_4" usage="blendindices" usageIndex="0" />
+         <value stream="0" offset="0x28" type="UInt8_N4" usage="blendweight" usageIndex="0" />
+     </vertex>
++    <!-- halomod: Halo 3 particle models (pmdf, e.g. the Bubble Shield's shield_sphere), MCC's 16-bit normals -->
++    <vertex type="0x03" name="s_particle_model_vertex">
++        <value stream="0" offset="0x0" type="UInt16_N4" usage="position" usageIndex="0" />
++        <value stream="0" offset="0x8" type="UInt16_N2" usage="texcoords" usageIndex="0" />
++        <value stream="0" offset="0xC" type="Int16_N4" usage="normal" usageIndex="0" />
++    </vertex>
+     <vertex type="0x0F" name="s_decorator_vertex">
+         <value stream="0" offset="0x0" type="UInt16_N4" usage="position" usageIndex="0" />
+         <value stream="0" offset="0x8" type="UInt16_N2" usage="texcoords" usageIndex="0" />
+diff --git a/Reclaimer.Core/Reclaimer.Core.csproj b/Reclaimer.Core/Reclaimer.Core.csproj
+index 4b49e822..c218c798 100644
+--- a/Reclaimer.Core/Reclaimer.Core.csproj
++++ b/Reclaimer.Core/Reclaimer.Core.csproj
+@@ -4,7 +4,8 @@
+         <!-- cant use MSBuildProjectName because it can end up being something like "ProjectName_tmp" under certain build conditions -->
+         <ProjectName>$([System.IO.Path]::GetFileName($(MSBuildProjectDirectory)))</ProjectName>
+         <OutputType>Library</OutputType>
+-        <TargetFramework>net9.0-windows</TargetFramework>
++        <TargetFramework>net10.0-windows</TargetFramework>
++        <LangVersion>13</LangVersion>
+         <Nullable>disable</Nullable>
+         <UseWPF>true</UseWPF>
+         <SignAssembly>true</SignAssembly>
+diff --git a/Reclaimer.Blam/Blam/Halo3/ParticleModelTag.cs b/Reclaimer.Blam/Blam/Halo3/ParticleModelTag.cs
+new file mode 100644
+index 00000000..8e25daa9
+--- /dev/null
++++ b/Reclaimer.Blam/Blam/Halo3/ParticleModelTag.cs
+@@ -0,0 +1,56 @@
++using Reclaimer.Blam.Common;
++using Reclaimer.Blam.Utilities;
++using Reclaimer.Geometry;
++using Reclaimer.IO;
++using Reclaimer.Utilities;
++
++namespace Reclaimer.Blam.Halo3
++{
++    /// <summary>
++    /// Halo 3 particle model (pmdf, halomod addition): its render geometry sits at offset 0 of the tag,
++    /// laid out like a render model's (meshes at +4, compression info at +16, per-mesh node maps at
++    /// +76, the resource at +124).
++    /// </summary>
++    public class ParticleModelTag : ContentTagDefinition<Scene>, IContentProvider<Model>
++    {
++        public ParticleModelTag(IIndexItem item)
++            : base(item)
++        { }
++
++        [Offset(4)]
++        public BlockCollection<SectionBlock> Sections { get; set; }
++
++        [Offset(16)]
++        public BlockCollection<BoundingBoxBlock> BoundingBoxes { get; set; }
++
++        [Offset(124)]
++        public ResourceIdentifier ResourcePointer { get; set; }
++
++        Model IContentProvider<Model>.GetContent() => GetModelContent();
++
++        public override Scene GetContent() => Scene.WrapSingleModel(GetModelContent(), BlamConstants.WorldUnitScale);
++
++        public Model GetModelContent()
++        {
++            var geoParams = new Halo3GeometryArgs
++            {
++                Cache = Cache,
++                Shaders = Array.Empty<ShaderBlock>(),
++                Sections = Sections,
++                NodeMaps = null,
++                ResourcePointer = ResourcePointer
++            };
++
++            var model = new Model { Name = Item.FileName, OriginalPath = Item.TagName };
++            model.Bones.Add(new Bone { Name = "root", LocalTransform = System.Numerics.Matrix4x4.Identity, WorldTransform = System.Numerics.Matrix4x4.Identity, ParentIndex = -1, FirstChildIndex = -1, NextSiblingIndex = -1 });
++            var region = new ModelRegion { Name = "particle_model" };
++            region.Permutations.Add(new ModelPermutation { Name = "default", MeshRange = (0, Sections.Count) });
++            model.Regions.Add(region);
++            model.Meshes.AddRange(Halo3Common.GetMeshes(geoParams, out _));
++
++            var bounds = BoundingBoxes[0];
++            model.SetCompressionBounds(new RealBounds3D(bounds.XBounds, bounds.YBounds, bounds.ZBounds), new RealBounds2D(bounds.UBounds, bounds.VBounds));
++            return model;
++        }
++    }
++}

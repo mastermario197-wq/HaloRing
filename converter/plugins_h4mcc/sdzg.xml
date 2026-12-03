@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<plugin game="Halo4" baseSize="0xC">
+	<revisions>
+		<revision author="Lord Zedd" version="1">Done.</revision>
+	</revisions>
+	<tagblock name="Required Objects" offset="0x0" visible="true" elementSize="0x10">
+		<tagRef name="Object" offset="0x0" visible="true" />
+	</tagblock>
+</plugin>

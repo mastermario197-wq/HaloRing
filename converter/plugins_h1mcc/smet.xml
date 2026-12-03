@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<plugin game="Halo1MCC" baseSize="0x104">
+	<!-- generated from Invader's definitions by converter\tools\invader2assembly.py -->
+ <flags16 name="shader flags" offset="0x0">
+  <bit name="simple parameterization" index="0" />
+  <bit name="ignore normals" index="1" />
+  <bit name="transparent lit" index="2" />
+ </flags16>
+ <enum16 name="detail level" offset="0x2">
+  <option name="high" value="0x0" />
+  <option name="medium" value="0x1" />
+  <option name="low" value="0x2" />
+  <option name="turd" value="0x3" />
+ </enum16>
+ <float32 name="power" offset="0x4" />
+ <vector3 name="color of emitted light" offset="0x8" />
+ <vector3 name="tint color" offset="0x14" />
+ <flags16 name="physics flags" offset="0x20">
+  <bit name="unused" index="0" />
+ </flags16>
+ <enum16 name="material type" offset="0x22">
+  <option name="dirt" value="0x0" />
+  <option name="sand" value="0x1" />
+  <option name="stone" value="0x2" />
+  <option name="snow" value="0x3" />
+  <option name="wood" value="0x4" />
+  <option name="metal hollow" value="0x5" />
+  <option name="metal thin" value="0x6" />
+  <option name="metal thick" value="0x7" />
+  <option name="rubber" value="0x8" />
+  <option name="glass" value="0x9" />
+  <option name="force field" value="0xA" />
+  <option name="grunt" value="0xB" />
+  <option name="hunter armor" value="0xC" />
+  <option name="hunter skin" value="0xD" />
+  <option name="elite" value="0xE" />
+  <option name="jackal" value="0xF" />
+  <option name="jackal energy shield" value="0x10" />
+  <option name="engineer skin" value="0x11" />
+  <option name="engineer force field" value="0x12" />
+  <option name="flood combat form" value="0x13" />
+  <option name="flood carrier form" value="0x14" />
+  <option name="cyborg armor" value="0x15" />
+  <option name="cyborg energy shield" value="0x16" />
+  <option name="human armor" value="0x17" />
+  <option name="human skin" value="0x18" />
+  <option name="sentinel" value="0x19" />
+  <option name="monitor" value="0x1A" />
+  <option name="plastic" value="0x1B" />
+  <option name="water" value="0x1C" />
+  <option name="leaves" value="0x1D" />
+  <option name="elite energy shield" value="0x1E" />
+  <option name="ice" value="0x1F" />
+  <option name="hunter shield" value="0x20" />
+ </enum16>
+ <uint16 name="shader type" offset="0x24" />
+ <flags16 name="meter flags" offset="0x28">
+  <bit name="decal" index="0" />
+  <bit name="two sided" index="1" />
+  <bit name="flash color is negative" index="2" />
+  <bit name="tint mode 2" index="3" />
+  <bit name="unfiltered" index="4" />
+ </flags16>
+ <tagref name="map" offset="0x4C" />
+ <vector3 name="gradient min color" offset="0x7C" />
+ <vector3 name="gradient max color" offset="0x88" />
+ <vector3 name="background color" offset="0x94" />
+ <vector3 name="flash color" offset="0xA0" />
+ <vector3 name="meter tint color" offset="0xAC" />
+ <float32 name="meter transparency" offset="0xB8" />
+ <float32 name="background transparency" offset="0xBC" />
+ <enum16 name="meter brightness source" offset="0xD8">
+  <option name="none" value="0x0" />
+  <option name="a out" value="0x1" />
+  <option name="b out" value="0x2" />
+  <option name="c out" value="0x3" />
+  <option name="d out" value="0x4" />
+ </enum16>
+ <enum16 name="flash brightness source" offset="0xDA">
+  <option name="none" value="0x0" />
+  <option name="a out" value="0x1" />
+  <option name="b out" value="0x2" />
+  <option name="c out" value="0x3" />
+  <option name="d out" value="0x4" />
+ </enum16>
+ <enum16 name="value source" offset="0xDC">
+  <option name="none" value="0x0" />
+  <option name="a out" value="0x1" />
+  <option name="b out" value="0x2" />
+  <option name="c out" value="0x3" />
+  <option name="d out" value="0x4" />
+ </enum16>
+ <enum16 name="gradient source" offset="0xDE">
+  <option name="none" value="0x0" />
+  <option name="a out" value="0x1" />
+  <option name="b out" value="0x2" />
+  <option name="c out" value="0x3" />
+  <option name="d out" value="0x4" />
+ </enum16>
+ <enum16 name="flash extension source" offset="0xE0">
+  <option name="none" value="0x0" />
+  <option name="a out" value="0x1" />
+  <option name="b out" value="0x2" />
+  <option name="c out" value="0x3" />
+  <option name="d out" value="0x4" />
+ </enum16>
+</plugin>

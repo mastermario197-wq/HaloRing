@@ -1,0 +1,606 @@
+<?xml version="1.0" encoding="utf-8"?>
+<plugin game="Halo1MCC" baseSize="0x6C">
+	<!-- generated from Invader's definitions by converter\tools\invader2assembly.py -->
+ <flags16 name="shader flags" offset="0x0">
+  <bit name="simple parameterization" index="0" />
+  <bit name="ignore normals" index="1" />
+  <bit name="transparent lit" index="2" />
+ </flags16>
+ <enum16 name="detail level" offset="0x2">
+  <option name="high" value="0x0" />
+  <option name="medium" value="0x1" />
+  <option name="low" value="0x2" />
+  <option name="turd" value="0x3" />
+ </enum16>
+ <float32 name="power" offset="0x4" />
+ <vector3 name="color of emitted light" offset="0x8" />
+ <vector3 name="tint color" offset="0x14" />
+ <flags16 name="physics flags" offset="0x20">
+  <bit name="unused" index="0" />
+ </flags16>
+ <enum16 name="material type" offset="0x22">
+  <option name="dirt" value="0x0" />
+  <option name="sand" value="0x1" />
+  <option name="stone" value="0x2" />
+  <option name="snow" value="0x3" />
+  <option name="wood" value="0x4" />
+  <option name="metal hollow" value="0x5" />
+  <option name="metal thin" value="0x6" />
+  <option name="metal thick" value="0x7" />
+  <option name="rubber" value="0x8" />
+  <option name="glass" value="0x9" />
+  <option name="force field" value="0xA" />
+  <option name="grunt" value="0xB" />
+  <option name="hunter armor" value="0xC" />
+  <option name="hunter skin" value="0xD" />
+  <option name="elite" value="0xE" />
+  <option name="jackal" value="0xF" />
+  <option name="jackal energy shield" value="0x10" />
+  <option name="engineer skin" value="0x11" />
+  <option name="engineer force field" value="0x12" />
+  <option name="flood combat form" value="0x13" />
+  <option name="flood carrier form" value="0x14" />
+  <option name="cyborg armor" value="0x15" />
+  <option name="cyborg energy shield" value="0x16" />
+  <option name="human armor" value="0x17" />
+  <option name="human skin" value="0x18" />
+  <option name="sentinel" value="0x19" />
+  <option name="monitor" value="0x1A" />
+  <option name="plastic" value="0x1B" />
+  <option name="water" value="0x1C" />
+  <option name="leaves" value="0x1D" />
+  <option name="elite energy shield" value="0x1E" />
+  <option name="ice" value="0x1F" />
+  <option name="hunter shield" value="0x20" />
+ </enum16>
+ <uint16 name="shader type" offset="0x24" />
+ <uint8 name="numeric counter limit" offset="0x28" />
+ <flags8 name="shader transparent generic flags" offset="0x29">
+  <bit name="alpha tested" index="0" />
+  <bit name="decal" index="1" />
+  <bit name="two sided" index="2" />
+  <bit name="first map is in screenspace" index="3" />
+  <bit name="draw before water" index="4" />
+  <bit name="ignore effect" index="5" />
+  <bit name="scale first map with distance" index="6" />
+  <bit name="numeric" index="7" />
+ </flags8>
+ <enum16 name="first map type" offset="0x2A">
+  <option name="2d map" value="0x0" />
+  <option name="first map is reflection cube map" value="0x1" />
+  <option name="first map is object centered cube map" value="0x2" />
+  <option name="first map is viewer centered cube map" value="0x3" />
+ </enum16>
+ <enum16 name="framebuffer blend function" offset="0x2C">
+  <option name="alpha blend" value="0x0" />
+  <option name="multiply" value="0x1" />
+  <option name="double multiply" value="0x2" />
+  <option name="add" value="0x3" />
+  <option name="subtract" value="0x4" />
+  <option name="component min" value="0x5" />
+  <option name="component max" value="0x6" />
+  <option name="alpha multiply add" value="0x7" />
+ </enum16>
+ <enum16 name="framebuffer fade mode" offset="0x2E">
+  <option name="none" value="0x0" />
+  <option name="fade when perpendicular" value="0x1" />
+  <option name="fade when parallel" value="0x2" />
+ </enum16>
+ <enum16 name="framebuffer fade source" offset="0x30">
+  <option name="none" value="0x0" />
+  <option name="a out" value="0x1" />
+  <option name="b out" value="0x2" />
+  <option name="c out" value="0x3" />
+  <option name="d out" value="0x4" />
+ </enum16>
+ <float32 name="lens flare spacing" offset="0x34" />
+ <tagref name="lens flare" offset="0x38" />
+ <tagblock name="extra layers" offset="0x48" elementSize="0x10">
+  <tagref name="shader" offset="0x0" />
+ </tagblock>
+ <tagblock name="maps" offset="0x54" elementSize="0x64">
+  <flags16 name="flags" offset="0x0">
+   <bit name="unfiltered" index="0" />
+   <bit name="u clamped" index="1" />
+   <bit name="v clamped" index="2" />
+  </flags16>
+  <float32 name="map u scale" offset="0x4" />
+  <float32 name="map v scale" offset="0x8" />
+  <float32 name="map u offset" offset="0xC" />
+  <float32 name="map v offset" offset="0x10" />
+  <float32 name="map rotation" offset="0x14" />
+  <float32 name="mipmap bias" offset="0x18" />
+  <tagref name="map" offset="0x1C" />
+  <enum16 name="u animation source" offset="0x2C">
+   <option name="none" value="0x0" />
+   <option name="a out" value="0x1" />
+   <option name="b out" value="0x2" />
+   <option name="c out" value="0x3" />
+   <option name="d out" value="0x4" />
+  </enum16>
+  <enum16 name="u animation function" offset="0x2E">
+   <option name="one" value="0x0" />
+   <option name="zero" value="0x1" />
+   <option name="cosine" value="0x2" />
+   <option name="cosine variable period" value="0x3" />
+   <option name="diagonal wave" value="0x4" />
+   <option name="diagonal wave variable period" value="0x5" />
+   <option name="slide" value="0x6" />
+   <option name="slide variable period" value="0x7" />
+   <option name="noise" value="0x8" />
+   <option name="jitter" value="0x9" />
+   <option name="wander" value="0xA" />
+   <option name="spark" value="0xB" />
+  </enum16>
+  <float32 name="u animation period" offset="0x30" />
+  <float32 name="u animation phase" offset="0x34" />
+  <float32 name="u animation scale" offset="0x38" />
+  <enum16 name="v animation source" offset="0x3C">
+   <option name="none" value="0x0" />
+   <option name="a out" value="0x1" />
+   <option name="b out" value="0x2" />
+   <option name="c out" value="0x3" />
+   <option name="d out" value="0x4" />
+  </enum16>
+  <enum16 name="v animation function" offset="0x3E">
+   <option name="one" value="0x0" />
+   <option name="zero" value="0x1" />
+   <option name="cosine" value="0x2" />
+   <option name="cosine variable period" value="0x3" />
+   <option name="diagonal wave" value="0x4" />
+   <option name="diagonal wave variable period" value="0x5" />
+   <option name="slide" value="0x6" />
+   <option name="slide variable period" value="0x7" />
+   <option name="noise" value="0x8" />
+   <option name="jitter" value="0x9" />
+   <option name="wander" value="0xA" />
+   <option name="spark" value="0xB" />
+  </enum16>
+  <float32 name="v animation period" offset="0x40" />
+  <float32 name="v animation phase" offset="0x44" />
+  <float32 name="v animation scale" offset="0x48" />
+  <enum16 name="rotation animation source" offset="0x4C">
+   <option name="none" value="0x0" />
+   <option name="a out" value="0x1" />
+   <option name="b out" value="0x2" />
+   <option name="c out" value="0x3" />
+   <option name="d out" value="0x4" />
+  </enum16>
+  <enum16 name="rotation animation function" offset="0x4E">
+   <option name="one" value="0x0" />
+   <option name="zero" value="0x1" />
+   <option name="cosine" value="0x2" />
+   <option name="cosine variable period" value="0x3" />
+   <option name="diagonal wave" value="0x4" />
+   <option name="diagonal wave variable period" value="0x5" />
+   <option name="slide" value="0x6" />
+   <option name="slide variable period" value="0x7" />
+   <option name="noise" value="0x8" />
+   <option name="jitter" value="0x9" />
+   <option name="wander" value="0xA" />
+   <option name="spark" value="0xB" />
+  </enum16>
+  <float32 name="rotation animation period" offset="0x50" />
+  <float32 name="rotation animation phase" offset="0x54" />
+  <float32 name="rotation animation scale" offset="0x58" />
+  <vector2 name="rotation animation center" offset="0x5C" />
+ </tagblock>
+ <tagblock name="stages" offset="0x60" elementSize="0x70">
+  <flags16 name="flags" offset="0x0">
+   <bit name="color mux" index="0" />
+   <bit name="alpha mux" index="1" />
+   <bit name="a out controls color0 animation" index="2" />
+  </flags16>
+  <enum16 name="color0 source" offset="0x4">
+   <option name="none" value="0x0" />
+   <option name="a" value="0x1" />
+   <option name="b" value="0x2" />
+   <option name="c" value="0x3" />
+   <option name="d" value="0x4" />
+  </enum16>
+  <enum16 name="color0 animation function" offset="0x6">
+   <option name="one" value="0x0" />
+   <option name="zero" value="0x1" />
+   <option name="cosine" value="0x2" />
+   <option name="cosine variable period" value="0x3" />
+   <option name="diagonal wave" value="0x4" />
+   <option name="diagonal wave variable period" value="0x5" />
+   <option name="slide" value="0x6" />
+   <option name="slide variable period" value="0x7" />
+   <option name="noise" value="0x8" />
+   <option name="jitter" value="0x9" />
+   <option name="wander" value="0xA" />
+   <option name="spark" value="0xB" />
+  </enum16>
+  <float32 name="color0 animation period" offset="0x8" />
+  <vector4 name="color0 animation lower bound" offset="0xC" />
+  <vector4 name="color0 animation upper bound" offset="0x1C" />
+  <vector4 name="color1" offset="0x2C" />
+  <enum16 name="input a" offset="0x3C">
+   <option name="zero" value="0x0" />
+   <option name="one" value="0x1" />
+   <option name="one half" value="0x2" />
+   <option name="negative one" value="0x3" />
+   <option name="negative one half" value="0x4" />
+   <option name="map color 0" value="0x5" />
+   <option name="map color 1" value="0x6" />
+   <option name="map color 2" value="0x7" />
+   <option name="map color 3" value="0x8" />
+   <option name="vertex color 0 diffuse light" value="0x9" />
+   <option name="vertex color 1 fade perpendicular" value="0xA" />
+   <option name="scratch color 0" value="0xB" />
+   <option name="scratch color 1" value="0xC" />
+   <option name="constant color 0" value="0xD" />
+   <option name="constant color 1" value="0xE" />
+   <option name="map alpha 0" value="0xF" />
+   <option name="map alpha 1" value="0x10" />
+   <option name="map alpha 2" value="0x11" />
+   <option name="map alpha 3" value="0x12" />
+   <option name="vertex alpha 0 fade none" value="0x13" />
+   <option name="vertex alpha 1 fade perpendicular" value="0x14" />
+   <option name="scratch alpha 0" value="0x15" />
+   <option name="scratch alpha 1" value="0x16" />
+   <option name="constant alpha 0" value="0x17" />
+   <option name="constant alpha 1" value="0x18" />
+  </enum16>
+  <enum16 name="input a mapping" offset="0x3E">
+   <option name="clamp x" value="0x0" />
+   <option name="1 clamp x" value="0x1" />
+   <option name="2" value="0x2" />
+   <option name="1 2" value="0x3" />
+   <option name="clamp x 1 2" value="0x4" />
+   <option name="1 2 clamp x" value="0x5" />
+   <option name="x" value="0x6" />
+   <option name="x 1" value="0x7" />
+  </enum16>
+  <enum16 name="input b" offset="0x40">
+   <option name="zero" value="0x0" />
+   <option name="one" value="0x1" />
+   <option name="one half" value="0x2" />
+   <option name="negative one" value="0x3" />
+   <option name="negative one half" value="0x4" />
+   <option name="map color 0" value="0x5" />
+   <option name="map color 1" value="0x6" />
+   <option name="map color 2" value="0x7" />
+   <option name="map color 3" value="0x8" />
+   <option name="vertex color 0 diffuse light" value="0x9" />
+   <option name="vertex color 1 fade perpendicular" value="0xA" />
+   <option name="scratch color 0" value="0xB" />
+   <option name="scratch color 1" value="0xC" />
+   <option name="constant color 0" value="0xD" />
+   <option name="constant color 1" value="0xE" />
+   <option name="map alpha 0" value="0xF" />
+   <option name="map alpha 1" value="0x10" />
+   <option name="map alpha 2" value="0x11" />
+   <option name="map alpha 3" value="0x12" />
+   <option name="vertex alpha 0 fade none" value="0x13" />
+   <option name="vertex alpha 1 fade perpendicular" value="0x14" />
+   <option name="scratch alpha 0" value="0x15" />
+   <option name="scratch alpha 1" value="0x16" />
+   <option name="constant alpha 0" value="0x17" />
+   <option name="constant alpha 1" value="0x18" />
+  </enum16>
+  <enum16 name="input b mapping" offset="0x42">
+   <option name="clamp x" value="0x0" />
+   <option name="1 clamp x" value="0x1" />
+   <option name="2" value="0x2" />
+   <option name="1 2" value="0x3" />
+   <option name="clamp x 1 2" value="0x4" />
+   <option name="1 2 clamp x" value="0x5" />
+   <option name="x" value="0x6" />
+   <option name="x 1" value="0x7" />
+  </enum16>
+  <enum16 name="input c" offset="0x44">
+   <option name="zero" value="0x0" />
+   <option name="one" value="0x1" />
+   <option name="one half" value="0x2" />
+   <option name="negative one" value="0x3" />
+   <option name="negative one half" value="0x4" />
+   <option name="map color 0" value="0x5" />
+   <option name="map color 1" value="0x6" />
+   <option name="map color 2" value="0x7" />
+   <option name="map color 3" value="0x8" />
+   <option name="vertex color 0 diffuse light" value="0x9" />
+   <option name="vertex color 1 fade perpendicular" value="0xA" />
+   <option name="scratch color 0" value="0xB" />
+   <option name="scratch color 1" value="0xC" />
+   <option name="constant color 0" value="0xD" />
+   <option name="constant color 1" value="0xE" />
+   <option name="map alpha 0" value="0xF" />
+   <option name="map alpha 1" value="0x10" />
+   <option name="map alpha 2" value="0x11" />
+   <option name="map alpha 3" value="0x12" />
+   <option name="vertex alpha 0 fade none" value="0x13" />
+   <option name="vertex alpha 1 fade perpendicular" value="0x14" />
+   <option name="scratch alpha 0" value="0x15" />
+   <option name="scratch alpha 1" value="0x16" />
+   <option name="constant alpha 0" value="0x17" />
+   <option name="constant alpha 1" value="0x18" />
+  </enum16>
+  <enum16 name="input c mapping" offset="0x46">
+   <option name="clamp x" value="0x0" />
+   <option name="1 clamp x" value="0x1" />
+   <option name="2" value="0x2" />
+   <option name="1 2" value="0x3" />
+   <option name="clamp x 1 2" value="0x4" />
+   <option name="1 2 clamp x" value="0x5" />
+   <option name="x" value="0x6" />
+   <option name="x 1" value="0x7" />
+  </enum16>
+  <enum16 name="input d" offset="0x48">
+   <option name="zero" value="0x0" />
+   <option name="one" value="0x1" />
+   <option name="one half" value="0x2" />
+   <option name="negative one" value="0x3" />
+   <option name="negative one half" value="0x4" />
+   <option name="map color 0" value="0x5" />
+   <option name="map color 1" value="0x6" />
+   <option name="map color 2" value="0x7" />
+   <option name="map color 3" value="0x8" />
+   <option name="vertex color 0 diffuse light" value="0x9" />
+   <option name="vertex color 1 fade perpendicular" value="0xA" />
+   <option name="scratch color 0" value="0xB" />
+   <option name="scratch color 1" value="0xC" />
+   <option name="constant color 0" value="0xD" />
+   <option name="constant color 1" value="0xE" />
+   <option name="map alpha 0" value="0xF" />
+   <option name="map alpha 1" value="0x10" />
+   <option name="map alpha 2" value="0x11" />
+   <option name="map alpha 3" value="0x12" />
+   <option name="vertex alpha 0 fade none" value="0x13" />
+   <option name="vertex alpha 1 fade perpendicular" value="0x14" />
+   <option name="scratch alpha 0" value="0x15" />
+   <option name="scratch alpha 1" value="0x16" />
+   <option name="constant alpha 0" value="0x17" />
+   <option name="constant alpha 1" value="0x18" />
+  </enum16>
+  <enum16 name="input d mapping" offset="0x4A">
+   <option name="clamp x" value="0x0" />
+   <option name="1 clamp x" value="0x1" />
+   <option name="2" value="0x2" />
+   <option name="1 2" value="0x3" />
+   <option name="clamp x 1 2" value="0x4" />
+   <option name="1 2 clamp x" value="0x5" />
+   <option name="x" value="0x6" />
+   <option name="x 1" value="0x7" />
+  </enum16>
+  <enum16 name="output ab" offset="0x4C">
+   <option name="alpha discard" value="0x0" />
+   <option name="alpha scratch alpha 0 final alpha" value="0x1" />
+   <option name="alpha scratch alpha 1" value="0x2" />
+   <option name="alpha vertex alpha 0 fog" value="0x3" />
+   <option name="alpha vertex alpha 1" value="0x4" />
+   <option name="alpha map alpha 0" value="0x5" />
+   <option name="alpha map alpha 1" value="0x6" />
+   <option name="alpha map alpha 2" value="0x7" />
+   <option name="alpha map alpha 3" value="0x8" />
+  </enum16>
+  <enum16 name="output ab function" offset="0x4E">
+   <option name="multiply" value="0x0" />
+   <option name="dot product" value="0x1" />
+  </enum16>
+  <enum16 name="output bc" offset="0x50">
+   <option name="alpha discard" value="0x0" />
+   <option name="alpha scratch alpha 0 final alpha" value="0x1" />
+   <option name="alpha scratch alpha 1" value="0x2" />
+   <option name="alpha vertex alpha 0 fog" value="0x3" />
+   <option name="alpha vertex alpha 1" value="0x4" />
+   <option name="alpha map alpha 0" value="0x5" />
+   <option name="alpha map alpha 1" value="0x6" />
+   <option name="alpha map alpha 2" value="0x7" />
+   <option name="alpha map alpha 3" value="0x8" />
+  </enum16>
+  <enum16 name="output cd function" offset="0x52">
+   <option name="multiply" value="0x0" />
+   <option name="dot product" value="0x1" />
+  </enum16>
+  <enum16 name="output ab cd mux sum" offset="0x54">
+   <option name="alpha discard" value="0x0" />
+   <option name="alpha scratch alpha 0 final alpha" value="0x1" />
+   <option name="alpha scratch alpha 1" value="0x2" />
+   <option name="alpha vertex alpha 0 fog" value="0x3" />
+   <option name="alpha vertex alpha 1" value="0x4" />
+   <option name="alpha map alpha 0" value="0x5" />
+   <option name="alpha map alpha 1" value="0x6" />
+   <option name="alpha map alpha 2" value="0x7" />
+   <option name="alpha map alpha 3" value="0x8" />
+  </enum16>
+  <enum16 name="output mapping color" offset="0x56">
+   <option name="color identity" value="0x0" />
+   <option name="color scale by 1 2" value="0x1" />
+   <option name="color scale by 2" value="0x2" />
+   <option name="color scale by 4" value="0x3" />
+   <option name="color bias by 1 2" value="0x4" />
+   <option name="color expand normal" value="0x5" />
+  </enum16>
+  <enum16 name="input a alpha" offset="0x58">
+   <option name="zero" value="0x0" />
+   <option name="one" value="0x1" />
+   <option name="one half" value="0x2" />
+   <option name="negative one" value="0x3" />
+   <option name="negative one half" value="0x4" />
+   <option name="map alpha 0" value="0x5" />
+   <option name="map alpha 1" value="0x6" />
+   <option name="map alpha 2" value="0x7" />
+   <option name="map alpha 3" value="0x8" />
+   <option name="vertex alpha 0 fade none" value="0x9" />
+   <option name="vertex alpha 1 fade perpendicular" value="0xA" />
+   <option name="scratch alpha 0" value="0xB" />
+   <option name="scratch alpha 1" value="0xC" />
+   <option name="constant alpha 0" value="0xD" />
+   <option name="constant alpha 1" value="0xE" />
+   <option name="map blue 0" value="0xF" />
+   <option name="map blue 1" value="0x10" />
+   <option name="map blue 2" value="0x11" />
+   <option name="map blue 3" value="0x12" />
+   <option name="vertex blue 0 blue light" value="0x13" />
+   <option name="vertex blue 1 fade parallel" value="0x14" />
+   <option name="scratch blue 0" value="0x15" />
+   <option name="scratch blue 1" value="0x16" />
+   <option name="constant blue 0" value="0x17" />
+   <option name="constant blue 1" value="0x18" />
+  </enum16>
+  <enum16 name="input a mapping alpha" offset="0x5A">
+   <option name="clamp x" value="0x0" />
+   <option name="1 clamp x" value="0x1" />
+   <option name="2" value="0x2" />
+   <option name="1 2" value="0x3" />
+   <option name="clamp x 1 2" value="0x4" />
+   <option name="1 2 clamp x" value="0x5" />
+   <option name="x" value="0x6" />
+   <option name="x 1" value="0x7" />
+  </enum16>
+  <enum16 name="input b alpha" offset="0x5C">
+   <option name="zero" value="0x0" />
+   <option name="one" value="0x1" />
+   <option name="one half" value="0x2" />
+   <option name="negative one" value="0x3" />
+   <option name="negative one half" value="0x4" />
+   <option name="map alpha 0" value="0x5" />
+   <option name="map alpha 1" value="0x6" />
+   <option name="map alpha 2" value="0x7" />
+   <option name="map alpha 3" value="0x8" />
+   <option name="vertex alpha 0 fade none" value="0x9" />
+   <option name="vertex alpha 1 fade perpendicular" value="0xA" />
+   <option name="scratch alpha 0" value="0xB" />
+   <option name="scratch alpha 1" value="0xC" />
+   <option name="constant alpha 0" value="0xD" />
+   <option name="constant alpha 1" value="0xE" />
+   <option name="map blue 0" value="0xF" />
+   <option name="map blue 1" value="0x10" />
+   <option name="map blue 2" value="0x11" />
+   <option name="map blue 3" value="0x12" />
+   <option name="vertex blue 0 blue light" value="0x13" />
+   <option name="vertex blue 1 fade parallel" value="0x14" />
+   <option name="scratch blue 0" value="0x15" />
+   <option name="scratch blue 1" value="0x16" />
+   <option name="constant blue 0" value="0x17" />
+   <option name="constant blue 1" value="0x18" />
+  </enum16>
+  <enum16 name="input b mapping alpha" offset="0x5E">
+   <option name="clamp x" value="0x0" />
+   <option name="1 clamp x" value="0x1" />
+   <option name="2" value="0x2" />
+   <option name="1 2" value="0x3" />
+   <option name="clamp x 1 2" value="0x4" />
+   <option name="1 2 clamp x" value="0x5" />
+   <option name="x" value="0x6" />
+   <option name="x 1" value="0x7" />
+  </enum16>
+  <enum16 name="input c alpha" offset="0x60">
+   <option name="zero" value="0x0" />
+   <option name="one" value="0x1" />
+   <option name="one half" value="0x2" />
+   <option name="negative one" value="0x3" />
+   <option name="negative one half" value="0x4" />
+   <option name="map alpha 0" value="0x5" />
+   <option name="map alpha 1" value="0x6" />
+   <option name="map alpha 2" value="0x7" />
+   <option name="map alpha 3" value="0x8" />
+   <option name="vertex alpha 0 fade none" value="0x9" />
+   <option name="vertex alpha 1 fade perpendicular" value="0xA" />
+   <option name="scratch alpha 0" value="0xB" />
+   <option name="scratch alpha 1" value="0xC" />
+   <option name="constant alpha 0" value="0xD" />
+   <option name="constant alpha 1" value="0xE" />
+   <option name="map blue 0" value="0xF" />
+   <option name="map blue 1" value="0x10" />
+   <option name="map blue 2" value="0x11" />
+   <option name="map blue 3" value="0x12" />
+   <option name="vertex blue 0 blue light" value="0x13" />
+   <option name="vertex blue 1 fade parallel" value="0x14" />
+   <option name="scratch blue 0" value="0x15" />
+   <option name="scratch blue 1" value="0x16" />
+   <option name="constant blue 0" value="0x17" />
+   <option name="constant blue 1" value="0x18" />
+  </enum16>
+  <enum16 name="input c mapping alpha" offset="0x62">
+   <option name="clamp x" value="0x0" />
+   <option name="1 clamp x" value="0x1" />
+   <option name="2" value="0x2" />
+   <option name="1 2" value="0x3" />
+   <option name="clamp x 1 2" value="0x4" />
+   <option name="1 2 clamp x" value="0x5" />
+   <option name="x" value="0x6" />
+   <option name="x 1" value="0x7" />
+  </enum16>
+  <enum16 name="input d alpha" offset="0x64">
+   <option name="zero" value="0x0" />
+   <option name="one" value="0x1" />
+   <option name="one half" value="0x2" />
+   <option name="negative one" value="0x3" />
+   <option name="negative one half" value="0x4" />
+   <option name="map alpha 0" value="0x5" />
+   <option name="map alpha 1" value="0x6" />
+   <option name="map alpha 2" value="0x7" />
+   <option name="map alpha 3" value="0x8" />
+   <option name="vertex alpha 0 fade none" value="0x9" />
+   <option name="vertex alpha 1 fade perpendicular" value="0xA" />
+   <option name="scratch alpha 0" value="0xB" />
+   <option name="scratch alpha 1" value="0xC" />
+   <option name="constant alpha 0" value="0xD" />
+   <option name="constant alpha 1" value="0xE" />
+   <option name="map blue 0" value="0xF" />
+   <option name="map blue 1" value="0x10" />
+   <option name="map blue 2" value="0x11" />
+   <option name="map blue 3" value="0x12" />
+   <option name="vertex blue 0 blue light" value="0x13" />
+   <option name="vertex blue 1 fade parallel" value="0x14" />
+   <option name="scratch blue 0" value="0x15" />
+   <option name="scratch blue 1" value="0x16" />
+   <option name="constant blue 0" value="0x17" />
+   <option name="constant blue 1" value="0x18" />
+  </enum16>
+  <enum16 name="input d mapping alpha" offset="0x66">
+   <option name="clamp x" value="0x0" />
+   <option name="1 clamp x" value="0x1" />
+   <option name="2" value="0x2" />
+   <option name="1 2" value="0x3" />
+   <option name="clamp x 1 2" value="0x4" />
+   <option name="1 2 clamp x" value="0x5" />
+   <option name="x" value="0x6" />
+   <option name="x 1" value="0x7" />
+  </enum16>
+  <enum16 name="output ab alpha" offset="0x68">
+   <option name="alpha discard" value="0x0" />
+   <option name="alpha scratch alpha 0 final alpha" value="0x1" />
+   <option name="alpha scratch alpha 1" value="0x2" />
+   <option name="alpha vertex alpha 0 fog" value="0x3" />
+   <option name="alpha vertex alpha 1" value="0x4" />
+   <option name="alpha map alpha 0" value="0x5" />
+   <option name="alpha map alpha 1" value="0x6" />
+   <option name="alpha map alpha 2" value="0x7" />
+   <option name="alpha map alpha 3" value="0x8" />
+  </enum16>
+  <enum16 name="output cd alpha" offset="0x6A">
+   <option name="alpha discard" value="0x0" />
+   <option name="alpha scratch alpha 0 final alpha" value="0x1" />
+   <option name="alpha scratch alpha 1" value="0x2" />
+   <option name="alpha vertex alpha 0 fog" value="0x3" />
+   <option name="alpha vertex alpha 1" value="0x4" />
+   <option name="alpha map alpha 0" value="0x5" />
+   <option name="alpha map alpha 1" value="0x6" />
+   <option name="alpha map alpha 2" value="0x7" />
+   <option name="alpha map alpha 3" value="0x8" />
+  </enum16>
+  <enum16 name="output ab cd mux sum alpha" offset="0x6C">
+   <option name="alpha discard" value="0x0" />
+   <option name="alpha scratch alpha 0 final alpha" value="0x1" />
+   <option name="alpha scratch alpha 1" value="0x2" />
+   <option name="alpha vertex alpha 0 fog" value="0x3" />
+   <option name="alpha vertex alpha 1" value="0x4" />
+   <option name="alpha map alpha 0" value="0x5" />
+   <option name="alpha map alpha 1" value="0x6" />
+   <option name="alpha map alpha 2" value="0x7" />
+   <option name="alpha map alpha 3" value="0x8" />
+  </enum16>
+  <enum16 name="output mapping alpha" offset="0x6E">
+   <option name="color identity" value="0x0" />
+   <option name="color scale by 1 2" value="0x1" />
+   <option name="color scale by 2" value="0x2" />
+   <option name="color scale by 4" value="0x3" />
+   <option name="color bias by 1 2" value="0x4" />
+   <option name="color expand normal" value="0x5" />
+  </enum16>
+ </tagblock>
+</plugin>

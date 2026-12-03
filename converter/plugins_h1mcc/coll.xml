@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<plugin game="Halo1MCC" baseSize="0x298">
+	<!-- generated from Invader's definitions by converter\tools\invader2assembly.py -->
+ <flags32 name="flags" offset="0x0">
+  <bit name="takes shield damage for children" index="0" />
+  <bit name="takes body damage for children" index="1" />
+  <bit name="always shields friendly damage" index="2" />
+  <bit name="passes area damage to children" index="3" />
+  <bit name="parent never takes body damage for us" index="4" />
+  <bit name="only damaged by explosives" index="5" />
+  <bit name="only damaged while occupied" index="6" />
+ </flags32>
+ <int16 name="indirect damage material" offset="0x4" />
+ <float32 name="maximum body vitality" offset="0x8" />
+ <float32 name="body system shock" offset="0xC" />
+ <float32 name="friendly damage resistance" offset="0x44" />
+ <tagref name="localized damage effect" offset="0x70" />
+ <float32 name="area damage effect threshold" offset="0x80" />
+ <tagref name="area damage effect" offset="0x84" />
+ <float32 name="body damaged threshold" offset="0x94" />
+ <tagref name="body damaged effect" offset="0x98" />
+ <tagref name="body depleted effect" offset="0xA8" />
+ <float32 name="body destroyed threshold" offset="0xB8" />
+ <tagref name="body destroyed effect" offset="0xBC" />
+ <float32 name="maximum shield vitality" offset="0xCC" />
+ <enum16 name="shield material type" offset="0xD2">
+  <option name="dirt" value="0x0" />
+  <option name="sand" value="0x1" />
+  <option name="stone" value="0x2" />
+  <option name="snow" value="0x3" />
+  <option name="wood" value="0x4" />
+  <option name="metal hollow" value="0x5" />
+  <option name="metal thin" value="0x6" />
+  <option name="metal thick" value="0x7" />
+  <option name="rubber" value="0x8" />
+  <option name="glass" value="0x9" />
+  <option name="force field" value="0xA" />
+  <option name="grunt" value="0xB" />
+  <option name="hunter armor" value="0xC" />
+  <option name="hunter skin" value="0xD" />
+  <option name="elite" value="0xE" />
+  <option name="jackal" value="0xF" />
+  <option name="jackal energy shield" value="0x10" />
+  <option name="engineer skin" value="0x11" />
+  <option name="engineer force field" value="0x12" />
+  <option name="flood combat form" value="0x13" />
+  <option name="flood carrier form" value="0x14" />
+  <option name="cyborg armor" value="0x15" />
+  <option name="cyborg energy shield" value="0x16" />
+  <option name="human armor" value="0x17" />
+  <option name="human skin" value="0x18" />
+  <option name="sentinel" value="0x19" />
+  <option name="monitor" value="0x1A" />
+  <option name="plastic" value="0x1B" />
+  <option name="water" value="0x1C" />
+  <option name="leaves" value="0x1D" />
+  <option name="elite energy shield" value="0x1E" />
+  <option name="ice" value="0x1F" />
+  <option name="hunter shield" value="0x20" />
+ </enum16>
+ <enum16 name="shield failure function" offset="0xEC">
+  <option name="linear" value="0x0" />
+  <option name="early" value="0x1" />
+  <option name="very early" value="0x2" />
+  <option name="late" value="0x3" />
+  <option name="very late" value="0x4" />
+  <option name="cosine" value="0x5" />
+ </enum16>
+ <float32 name="shield failure threshold" offset="0xF0" />
+ <float32 name="failing shield leak fraction" offset="0xF4" />
+ <float32 name="minimum stun damage" offset="0x108" />
+ <float32 name="stun time" offset="0x10C" />
+ <float32 name="recharge time" offset="0x110" />
+ <float32 name="shield damaged threshold" offset="0x184" />
+ <tagref name="shield damaged effect" offset="0x188" />
+ <tagref name="shield depleted effect" offset="0x198" />
+ <tagref name="shield recharging effect" offset="0x1A8" />
+ <float32 name="shield recharge rate" offset="0x1C0" />
+ <tagblock name="materials" offset="0x234" elementSize="0x48">
+  <ascii name="name" offset="0x0" size="0x20" />
+  <flags32 name="flags" offset="0x20">
+   <bit name="head" index="0" />
+  </flags32>
+  <enum16 name="material type" offset="0x24">
+   <option name="dirt" value="0x0" />
+   <option name="sand" value="0x1" />
+   <option name="stone" value="0x2" />
+   <option name="snow" value="0x3" />
+   <option name="wood" value="0x4" />
+   <option name="metal hollow" value="0x5" />
+   <option name="metal thin" value="0x6" />
+   <option name="metal thick" value="0x7" />
+   <option name="rubber" value="0x8" />
+   <option name="glass" value="0x9" />
+   <option name="force field" value="0xA" />
+   <option name="grunt" value="0xB" />
+   <option name="hunter armor" value="0xC" />
+   <option name="hunter skin" value="0xD" />
+   <option name="elite" value="0xE" />
+   <option name="jackal" value="0xF" />
+   <option name="jackal energy shield" value="0x10" />
+   <option name="engineer skin" value="0x11" />
+   <option name="engineer force field" value="0x12" />
+   <option name="flood combat form" value="0x13" />
+   <option name="flood carrier form" value="0x14" />
+   <option name="cyborg armor" value="0x15" />
+   <option name="cyborg energy shield" value="0x16" />
+   <option name="human armor" value="0x17" />
+   <option name="human skin" value="0x18" />
+   <option name="sentinel" value="0x19" />
+   <option name="monitor" value="0x1A" />
+   <option name="plastic" value="0x1B" />
+   <option name="water" value="0x1C" />
+   <option name="leaves" value="0x1D" />
+   <option name="elite energy shield" value="0x1E" />
+   <option name="ice" value="0x1F" />
+   <option name="hunter shield" value="0x20" />
+  </enum16>
+  <float32 name="shield leak percentage" offset="0x28" />
+  <float32 name="shield damage multiplier" offset="0x2C" />
+  <float32 name="body damage multiplier" offset="0x3C" />
+ </tagblock>
+ <tagblock name="regions" offset="0x240" elementSize="0x54">
+  <ascii name="name" offset="0x0" size="0x20" />
+  <flags32 name="flags" offset="0x20">
+   <bit name="lives until object dies" index="0" />
+   <bit name="forces object to die" index="1" />
+   <bit name="dies when object dies" index="2" />
+   <bit name="dies when object is damaged" index="3" />
+   <bit name="disappears when shield is off" index="4" />
+   <bit name="inhibits melee attack" index="5" />
+   <bit name="inhibits weapon attack" index="6" />
+   <bit name="inhibits walking" index="7" />
+   <bit name="forces drop weapon" index="8" />
+   <bit name="causes head maimed scream" index="9" />
+  </flags32>
+  <float32 name="damage threshold" offset="0x28" />
+  <tagref name="destroyed effect" offset="0x38" />
+  <tagblock name="permutations" offset="0x48" elementSize="0x20">
+   <ascii name="name" offset="0x0" size="0x20" />
+  </tagblock>
+ </tagblock>
+ <tagblock name="modifiers" offset="0x24C" elementSize="0x34">
+ </tagblock>
+ <rangef name="x" offset="0x268" />
+ <rangef name="y" offset="0x270" />
+ <rangef name="z" offset="0x278" />
+ <tagblock name="pathfinding spheres" offset="0x280" elementSize="0x20">
+  <int16 name="node" offset="0x0" />
+  <vector3 name="center" offset="0x10" />
+  <float32 name="radius" offset="0x1C" />
+ </tagblock>
+ <tagblock name="nodes" offset="0x28C" elementSize="0x40">
+  <ascii name="name" offset="0x0" size="0x20" />
+  <int16 name="region" offset="0x20" />
+  <int16 name="parent node" offset="0x22" />
+  <int16 name="next sibling node" offset="0x24" />
+  <int16 name="first child node" offset="0x26" />
+  <int16 name="name thing" offset="0x32" />
+  <tagblock name="bsps" offset="0x34" elementSize="0x60">
+   <tagblock name="bsp3d nodes" offset="0x0" elementSize="0xC">
+    <uint32 name="plane" offset="0x0" />
+    <uint32 name="back child" offset="0x4" />
+    <uint32 name="front child" offset="0x8" />
+   </tagblock>
+   <tagblock name="planes" offset="0xC" elementSize="0x10">
+    <vector4 name="plane" offset="0x0" />
+   </tagblock>
+   <tagblock name="leaves" offset="0x18" elementSize="0x8">
+    <flags16 name="flags" offset="0x0">
+     <bit name="contains double sided surfaces" index="0" />
+    </flags16>
+    <uint16 name="bsp2d reference count" offset="0x2" />
+    <uint32 name="first bsp2d reference" offset="0x4" />
+   </tagblock>
+   <tagblock name="bsp2d references" offset="0x24" elementSize="0x8">
+    <uint32 name="plane" offset="0x0" />
+    <uint32 name="bsp2d node" offset="0x4" />
+   </tagblock>
+   <tagblock name="bsp2d nodes" offset="0x30" elementSize="0x14">
+    <vector3 name="plane" offset="0x0" />
+    <uint32 name="left child" offset="0xC" />
+    <uint32 name="right child" offset="0x10" />
+   </tagblock>
+   <tagblock name="surfaces" offset="0x3C" elementSize="0xC">
+    <uint32 name="plane" offset="0x0" />
+    <uint32 name="first edge" offset="0x4" />
+    <flags8 name="flags" offset="0x8">
+     <bit name="two sided" index="0" />
+     <bit name="invisible" index="1" />
+     <bit name="climbable" index="2" />
+     <bit name="breakable" index="3" />
+    </flags8>
+    <int8 name="breakable surface" offset="0x9" />
+    <int16 name="material" offset="0xA" />
+   </tagblock>
+   <tagblock name="edges" offset="0x48" elementSize="0x18">
+    <uint32 name="start vertex" offset="0x0" />
+    <uint32 name="end vertex" offset="0x4" />
+    <uint32 name="forward edge" offset="0x8" />
+    <uint32 name="reverse edge" offset="0xC" />
+    <uint32 name="left surface" offset="0x10" />
+    <uint32 name="right surface" offset="0x14" />
+   </tagblock>
+   <tagblock name="vertices" offset="0x54" elementSize="0x10">
+    <vector3 name="point" offset="0x0" />
+    <uint32 name="first edge" offset="0xC" />
+   </tagblock>
+  </tagblock>
+ </tagblock>
+</plugin>

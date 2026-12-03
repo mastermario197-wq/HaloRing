@@ -1,0 +1,2 @@
+fd14ef3c46135e9422966c6a64cd926fb0bd23fb 2026-08-02
+Assembly (XboxChaos/Assembly) src/Assembly/Plugins/Halo4MCC + Halo4 (gaps, see LIST.txt)

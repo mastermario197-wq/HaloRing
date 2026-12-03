@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<plugin game="Reach" baseSize="0x15C">
+	<!-- Automatically generated plugin -->
+	<revisions>
+		<revision author="DarkShallFall" version="1">Mapped plugin structure a new.</revision>
+		<revision author="halomod" version="2">Named the categories and options (TagTool RenderMethodDefinition, same offsets as Halo 3).</revision>
+	</revisions>
+	<tagRef name="Global Options" offset="0x0" visible="true" />
+	<tagblock name="Categories" offset="0x10" visible="true" elementSize="0x18">
+		<stringid name="Category Name" offset="0x0" visible="true" />
+		<tagblock name="Options" offset="0x4" visible="true" elementSize="0x1C">
+			<stringid name="Option Name" offset="0x0" visible="true" />
+			<tagRef name="Option" offset="0x4" visible="true" />
+			<stringid name="Vertex Function" offset="0x14" visible="true" />
+			<stringid name="Pixel Function" offset="0x18" visible="true" />
+		</tagblock>
+		<stringid name="Vertex Function" offset="0x10" visible="true" />
+		<stringid name="Pixel Function" offset="0x14" visible="true" />
+	</tagblock>
+	<tagblock name="Unknown" offset="0x1C" visible="true" elementSize="0x10">
+		<undefined name="Unknown" offset="0x0" visible="true" />
+		<tagblock name="Unknown" offset="0x4" visible="true" elementSize="0x1C">
+			<undefined name="Unknown" offset="0x0" visible="true" />
+			<tagblock name="Unknown" offset="0x4" visible="true" elementSize="0x2">
+				<int16 name="Unknown" offset="0x0" visible="true" />
+			</tagblock>
+			<tagblock name="Unknown" offset="0x10" visible="true" elementSize="0x2">
+				<int16 name="Unknown" offset="0x0" visible="true" />
+			</tagblock>
+		</tagblock>
+	</tagblock>
+	<tagblock name="Unknown" offset="0x28" visible="true" elementSize="0x4">
+		<undefined name="Unknown" offset="0x0" visible="true" />
+	</tagblock>
+	<tagRef name="Unknown" offset="0x34" visible="true" />
+	<tagRef name="Unknown" offset="0x44" visible="true" />
+	<undefined name="Unknown" offset="0x54" visible="true" />
+	<undefined name="Unknown" offset="0x58" visible="true" />
+	<ascii name="Name" offset="0x5C" size="0x100" visible="true" />
+</plugin>

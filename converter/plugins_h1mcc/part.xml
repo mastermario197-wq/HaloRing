@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<plugin game="Halo1MCC" baseSize="0x164">
+	<!-- generated from Invader's definitions by converter\tools\invader2assembly.py -->
+ <flags32 name="flags" offset="0x0">
+  <bit name="can animate backwards" index="0" />
+  <bit name="animation stops at rest" index="1" />
+  <bit name="animation starts on random frame" index="2" />
+  <bit name="animate once per frame" index="3" />
+  <bit name="dies at rest" index="4" />
+  <bit name="dies on contact with structure" index="5" />
+  <bit name="tint from diffuse texture" index="6" />
+  <bit name="dies on contact with water" index="7" />
+  <bit name="dies on contact with air" index="8" />
+  <bit name="self illuminated" index="9" />
+  <bit name="random horizontal mirroring" index="10" />
+  <bit name="random vertical mirroring" index="11" />
+ </flags32>
+ <tagref name="bitmap" offset="0x4" />
+ <tagref name="physics" offset="0x14" />
+ <tagref name="sir marty exchanged his children for thine" offset="0x24" />
+ <rangef name="lifespan" offset="0x38" />
+ <float32 name="fade in time" offset="0x40" />
+ <float32 name="fade out time" offset="0x44" />
+ <tagref name="collision effect" offset="0x48" />
+ <tagref name="death effect" offset="0x58" />
+ <float32 name="minimum size" offset="0x68" />
+ <rangef name="radius animation" offset="0x74" />
+ <rangef name="animation rate" offset="0x80" />
+ <float32 name="contact deterioration" offset="0x88" />
+ <float32 name="fade start size" offset="0x8C" />
+ <float32 name="fade end size" offset="0x90" />
+ <int16 name="first sequence index" offset="0x98" />
+ <int16 name="initial sequence count" offset="0x9A" />
+ <int16 name="looping sequence count" offset="0x9C" />
+ <int16 name="final sequence count" offset="0x9E" />
+ <float32 name="sprite size" offset="0xA8" />
+ <enum16 name="orientation" offset="0xAC">
+  <option name="screen facing" value="0x0" />
+  <option name="parallel to direction" value="0x1" />
+  <option name="perpendicular to direction" value="0x2" />
+ </enum16>
+ <enum16 name="shader type" offset="0xD4">
+  <option name="screen" value="0x0" />
+  <option name="effect" value="0x1" />
+  <option name="decal" value="0x2" />
+  <option name="environment" value="0x3" />
+  <option name="model" value="0x4" />
+  <option name="transparent generic" value="0x5" />
+  <option name="transparent chicago" value="0x6" />
+  <option name="transparent chicago extended" value="0x7" />
+  <option name="transparent water" value="0x8" />
+  <option name="transparent glass" value="0x9" />
+  <option name="transparent meter" value="0xA" />
+  <option name="transparent plasma" value="0xB" />
+ </enum16>
+ <flags16 name="shader flags" offset="0xD8">
+  <bit name="sort bias" index="0" />
+  <bit name="nonlinear tint" index="1" />
+  <bit name="don't overdraw fp weapon" index="2" />
+ </flags16>
+ <enum16 name="framebuffer blend function" offset="0xDA">
+  <option name="alpha blend" value="0x0" />
+  <option name="multiply" value="0x1" />
+  <option name="double multiply" value="0x2" />
+  <option name="add" value="0x3" />
+  <option name="subtract" value="0x4" />
+  <option name="component min" value="0x5" />
+  <option name="component max" value="0x6" />
+  <option name="alpha multiply add" value="0x7" />
+ </enum16>
+ <enum16 name="framebuffer fade mode" offset="0xDC">
+  <option name="none" value="0x0" />
+  <option name="fade when perpendicular" value="0x1" />
+  <option name="fade when parallel" value="0x2" />
+ </enum16>
+ <flags16 name="bitmap flags" offset="0xDE">
+  <bit name="unfiltered" index="0" />
+ </flags16>
+ <tagref name="secondary bitmap" offset="0xFC" />
+ <enum16 name="anchor" offset="0x10C">
+  <option name="with primary" value="0x0" />
+  <option name="with screen space" value="0x1" />
+  <option name="zsprite" value="0x2" />
+ </enum16>
+ <flags16 name="secondary bitmap flags" offset="0x10E">
+  <bit name="unfiltered" index="0" />
+ </flags16>
+ <enum16 name="u animation source" offset="0x110">
+  <option name="none" value="0x0" />
+  <option name="a out" value="0x1" />
+  <option name="b out" value="0x2" />
+  <option name="c out" value="0x3" />
+  <option name="d out" value="0x4" />
+ </enum16>
+ <enum16 name="u animation function" offset="0x112">
+  <option name="one" value="0x0" />
+  <option name="zero" value="0x1" />
+  <option name="cosine" value="0x2" />
+  <option name="cosine variable period" value="0x3" />
+  <option name="diagonal wave" value="0x4" />
+  <option name="diagonal wave variable period" value="0x5" />
+  <option name="slide" value="0x6" />
+  <option name="slide variable period" value="0x7" />
+  <option name="noise" value="0x8" />
+  <option name="jitter" value="0x9" />
+  <option name="wander" value="0xA" />
+  <option name="spark" value="0xB" />
+ </enum16>
+ <float32 name="u animation period" offset="0x114" />
+ <float32 name="u animation phase" offset="0x118" />
+ <float32 name="u animation scale" offset="0x11C" />
+ <enum16 name="v animation source" offset="0x120">
+  <option name="none" value="0x0" />
+  <option name="a out" value="0x1" />
+  <option name="b out" value="0x2" />
+  <option name="c out" value="0x3" />
+  <option name="d out" value="0x4" />
+ </enum16>
+ <enum16 name="v animation function" offset="0x122">
+  <option name="one" value="0x0" />
+  <option name="zero" value="0x1" />
+  <option name="cosine" value="0x2" />
+  <option name="cosine variable period" value="0x3" />
+  <option name="diagonal wave" value="0x4" />
+  <option name="diagonal wave variable period" value="0x5" />
+  <option name="slide" value="0x6" />
+  <option name="slide variable period" value="0x7" />
+  <option name="noise" value="0x8" />
+  <option name="jitter" value="0x9" />
+  <option name="wander" value="0xA" />
+  <option name="spark" value="0xB" />
+ </enum16>
+ <float32 name="v animation period" offset="0x124" />
+ <float32 name="v animation phase" offset="0x128" />
+ <float32 name="v animation scale" offset="0x12C" />
+ <enum16 name="rotation animation source" offset="0x130">
+  <option name="none" value="0x0" />
+  <option name="a out" value="0x1" />
+  <option name="b out" value="0x2" />
+  <option name="c out" value="0x3" />
+  <option name="d out" value="0x4" />
+ </enum16>
+ <enum16 name="rotation animation function" offset="0x132">
+  <option name="one" value="0x0" />
+  <option name="zero" value="0x1" />
+  <option name="cosine" value="0x2" />
+  <option name="cosine variable period" value="0x3" />
+  <option name="diagonal wave" value="0x4" />
+  <option name="diagonal wave variable period" value="0x5" />
+  <option name="slide" value="0x6" />
+  <option name="slide variable period" value="0x7" />
+  <option name="noise" value="0x8" />
+  <option name="jitter" value="0x9" />
+  <option name="wander" value="0xA" />
+  <option name="spark" value="0xB" />
+ </enum16>
+ <float32 name="rotation animation period" offset="0x134" />
+ <float32 name="rotation animation phase" offset="0x138" />
+ <float32 name="rotation animation scale" offset="0x13C" />
+ <vector2 name="rotation animation center" offset="0x140" />
+ <float32 name="zsprite radius scale" offset="0x14C" />
+</plugin>

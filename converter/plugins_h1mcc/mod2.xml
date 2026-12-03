@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<plugin game="Halo1MCC" baseSize="0xE8">
+	<!-- generated from Invader's definitions by converter\tools\invader2assembly.py -->
+ <flags32 name="flags" offset="0x0">
+  <bit name="blend shared normals" index="0" />
+  <bit name="parts have local nodes" index="1" />
+  <bit name="ignore skinning" index="2" />
+ </flags32>
+ <int32 name="node list checksum" offset="0x4" />
+ <float32 name="super high detail cutoff" offset="0x8" />
+ <float32 name="high detail cutoff" offset="0xC" />
+ <float32 name="medium detail cutoff" offset="0x10" />
+ <float32 name="low detail cutoff" offset="0x14" />
+ <float32 name="super low detail cutoff" offset="0x18" />
+ <uint16 name="super low detail node count" offset="0x1C" />
+ <uint16 name="low detail node count" offset="0x1E" />
+ <uint16 name="medium detail node count" offset="0x20" />
+ <uint16 name="high detail node count" offset="0x22" />
+ <uint16 name="super high detail node count" offset="0x24" />
+ <float32 name="base map u scale" offset="0x30" />
+ <float32 name="base map v scale" offset="0x34" />
+ <tagblock name="markers" offset="0xAC" elementSize="0x40">
+  <ascii name="name" offset="0x0" size="0x20" />
+  <int16 name="magic identifier" offset="0x20" />
+  <tagblock name="instances" offset="0x34" elementSize="0x20">
+   <uint8 name="region index" offset="0x0" />
+   <uint8 name="permutation index" offset="0x1" />
+   <uint8 name="node index" offset="0x2" />
+   <vector3 name="translation" offset="0x4" />
+   <vector4 name="rotation" offset="0x10" />
+  </tagblock>
+ </tagblock>
+ <tagblock name="nodes" offset="0xB8" elementSize="0x9C">
+  <ascii name="name" offset="0x0" size="0x20" />
+  <int16 name="next sibling node index" offset="0x20" />
+  <int16 name="first child node index" offset="0x22" />
+  <int16 name="parent node index" offset="0x24" />
+  <vector3 name="default translation" offset="0x28" />
+  <vector4 name="default rotation" offset="0x34" />
+  <float32 name="node distance from parent" offset="0x44" />
+  <float32 name="scale" offset="0x68" />
+  <vector3 name="rotation row 0" offset="0x6C" />
+  <vector3 name="rotation row 1" offset="0x78" />
+  <vector3 name="rotation row 2" offset="0x84" />
+  <vector3 name="translation" offset="0x90" />
+ </tagblock>
+ <tagblock name="regions" offset="0xC4" elementSize="0x4C">
+  <ascii name="name" offset="0x0" size="0x20" />
+  <tagblock name="permutations" offset="0x40" elementSize="0x58">
+   <ascii name="name" offset="0x0" size="0x20" />
+   <flags32 name="flags" offset="0x20">
+    <bit name="cannot be chosen randomly" index="0" />
+   </flags32>
+   <uint16 name="permutation number" offset="0x24" />
+   <int16 name="super low" offset="0x40" />
+   <int16 name="low" offset="0x42" />
+   <int16 name="medium" offset="0x44" />
+   <int16 name="high" offset="0x46" />
+   <int16 name="super high" offset="0x48" />
+   <tagblock name="markers" offset="0x4C" elementSize="0x50">
+    <ascii name="name" offset="0x0" size="0x20" />
+    <int16 name="node index" offset="0x20" />
+    <vector4 name="rotation" offset="0x24" />
+    <vector3 name="translation" offset="0x34" />
+   </tagblock>
+  </tagblock>
+ </tagblock>
+ <tagblock name="geometries" offset="0xD0" elementSize="0x30">
+  <flags32 name="flags" offset="0x0">
+   <bit name="unused" index="0" />
+  </flags32>
+  <tagblock name="parts" offset="0x24" elementSize="0x84">
+   <flags32 name="flags" offset="0x0">
+    <bit name="stripped internal" index="0" />
+    <bit name="zoner" index="1" />
+   </flags32>
+   <int16 name="shader index" offset="0x4" />
+   <uint8 name="prev filthy part index" offset="0x6" />
+   <uint8 name="next filthy part index" offset="0x7" />
+   <int16 name="centroid primary node" offset="0x8" />
+   <int16 name="centroid secondary node" offset="0xA" />
+   <float32 name="centroid primary weight" offset="0xC" />
+   <float32 name="centroid secondary weight" offset="0x10" />
+   <vector3 name="centroid" offset="0x14" />
+   <tagblock name="uncompressed vertices" offset="0x20" elementSize="0x44">
+    <vector3 name="position" offset="0x0" />
+    <vector3 name="normal" offset="0xC" />
+    <vector3 name="binormal" offset="0x18" />
+    <vector3 name="tangent" offset="0x24" />
+    <vector2 name="texture coords" offset="0x30" />
+    <int16 name="node0 index" offset="0x38" />
+    <int16 name="node1 index" offset="0x3A" />
+    <float32 name="node0 weight" offset="0x3C" />
+    <float32 name="node1 weight" offset="0x40" />
+   </tagblock>
+   <tagblock name="compressed vertices" offset="0x2C" elementSize="0x20">
+    <vector3 name="position" offset="0x0" />
+    <uint32 name="normal" offset="0xC" />
+    <uint32 name="binormal" offset="0x10" />
+    <uint32 name="tangent" offset="0x14" />
+    <int16 name="texture coordinate u" offset="0x18" />
+    <int16 name="texture coordinate v" offset="0x1A" />
+    <int8 name="node0 index" offset="0x1C" />
+    <int8 name="node1 index" offset="0x1D" />
+    <uint16 name="node0 weight" offset="0x1E" />
+   </tagblock>
+   <tagblock name="triangles" offset="0x38" elementSize="0x6">
+    <int16 name="vertex0 index" offset="0x0" />
+    <int16 name="vertex1 index" offset="0x2" />
+    <int16 name="vertex2 index" offset="0x4" />
+   </tagblock>
+   <enum16 name="triangle buffer type" offset="0x44">
+    <option name="triangle list" value="0x0" />
+    <option name="triangle strip" value="0x1" />
+   </enum16>
+   <uint32 name="triangle count" offset="0x48" />
+   <uint32 name="triangle offset" offset="0x4C" />
+   <uint32 name="triangle offset 2" offset="0x50" />
+   <enum16 name="vertex type" offset="0x54">
+    <option name="structure bsp uncompressed rendered vertices" value="0x0" />
+    <option name="structure bsp compressed rendered vertices" value="0x1" />
+    <option name="structure bsp uncompressed lightmap vertices" value="0x2" />
+    <option name="structure bsp compressed lightmap vertices" value="0x3" />
+    <option name="model uncompressed" value="0x4" />
+    <option name="model compressed" value="0x5" />
+   </enum16>
+   <uint32 name="vertex count" offset="0x58" />
+   <uint32 name="vertex pointer" offset="0x60" />
+   <uint32 name="vertex offset" offset="0x64" />
+   <uint8 name="local node count" offset="0x6B" />
+   <uint8 name="local node indices 0" offset="0x6C" />
+   <uint8 name="local node indices 1" offset="0x6D" />
+   <uint8 name="local node indices 2" offset="0x6E" />
+   <uint8 name="local node indices 3" offset="0x6F" />
+   <uint8 name="local node indices 4" offset="0x70" />
+   <uint8 name="local node indices 5" offset="0x71" />
+   <uint8 name="local node indices 6" offset="0x72" />
+   <uint8 name="local node indices 7" offset="0x73" />
+   <uint8 name="local node indices 8" offset="0x74" />
+   <uint8 name="local node indices 9" offset="0x75" />
+   <uint8 name="local node indices 10" offset="0x76" />
+   <uint8 name="local node indices 11" offset="0x77" />
+   <uint8 name="local node indices 12" offset="0x78" />
+   <uint8 name="local node indices 13" offset="0x79" />
+   <uint8 name="local node indices 14" offset="0x7A" />
+   <uint8 name="local node indices 15" offset="0x7B" />
+   <uint8 name="local node indices 16" offset="0x7C" />
+   <uint8 name="local node indices 17" offset="0x7D" />
+   <uint8 name="local node indices 18" offset="0x7E" />
+   <uint8 name="local node indices 19" offset="0x7F" />
+   <uint8 name="local node indices 20" offset="0x80" />
+   <uint8 name="local node indices 21" offset="0x81" />
+  </tagblock>
+ </tagblock>
+ <tagblock name="shaders" offset="0xDC" elementSize="0x20">
+  <tagref name="shader" offset="0x0" />
+  <int16 name="permutation" offset="0x10" />
+ </tagblock>
+</plugin>

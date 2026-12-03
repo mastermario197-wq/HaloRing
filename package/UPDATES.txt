@@ -1,0 +1,474 @@
+HALO RING - UPDATES
+===================
+What changed in each version, newest first. After updating, unzip the new version over your old
+HaloRing folder and run Setup.bat again (your settings and saved loadouts are kept).
+
+
+3.2
+---
+- Hologram is a real decoy now: enemies near it turn and attack it instead of you, even ones
+  already fighting you, until it fades. Then they come back for you.
+- Fixed: the Hologram stopped after a step or two instead of running forward, and could climb
+  into the sky.
+- Active Camo hides your legs too (before, only your gun went see-through).
+- Sprinting has an animation for every gun: Reach and Halo 4 guns play their own, and Halo CE,
+  Halo 2, Halo 3 and ODST guns borrow the matching Reach gun's sprint pose.
+
+3.1
+---
+Run Setup.bat again after unzipping (the ability sounds, the Hardlight Shield's animation and the
+new shield and field looks are built from your Master Chief Collection's Reach, Halo 4 and Halo 3).
+- Duplicate abilities removed: Halo 4's Jet Pack, Hologram and Active Camo are gone (Reach's stay),
+  12 abilities in all. A saved choice of one of them moves to Reach's. The HUD no longer shows which
+  game an ability is from.
+- Every armor ability and piece of equipment has Halo's own sounds now (Armor Lock's charge-up, the
+  shields' hum and hits, the Regeneration Field, the Autosentry, the Trip Mine arming and going off...).
+- Active Camo really hides you: Chief turns see-through with Halo's shimmer, and enemies lose track
+  of you, even ones already fighting you, until you attack (that ends the camo) or it runs out. It
+  doesn't make you invulnerable: you still take damage if something hits you.
+- Hardlight Shield: Halo 4's third-person animation, with the camera behind Chief. The shield sits
+  where Halo 4 puts it and tilts with your aim, and Chief's legs walk under it.
+- Drop Shield: the bubble looks like Reach's now (orange-tinted energy with drifting veins and a
+  bright rim). Regeneration Field: Halo 4's own gold healing dome. It lasts 10 s.
+- Autosentry: rises out of the ground in front of you with Halo 4's deploy animation.
+- No status effects: poison, rot, bleed, frost, sleep, madness and death blight can't build up on you.
+- Fixed: riding a lift could kill you (the game counted it as a fall).
+- Pause menu: the mouse works properly (pointing at a row picks it, a click selects it). Before,
+  Elden Ring's own menu also took the click and could close everything.
+
+3.0
+---
+Run Setup.bat again after unzipping (the abilities' third-person animations, the shields, the
+turrets and the Halo 3 equipment are built from your Master Chief Collection's Reach, Halo 4 and
+Halo 3).
+- ARMOR ABILITIES: all of Halo: Reach's and Halo 4's, always on the HUD (low on the left: name, game,
+  energy bar). D-pad left / right (Left / Right arrows) choose one, RB (Left Shift) uses it. Each has
+  its own energy, with Halo's own costs and recharge.
+  - Sprint, Evade and the Thruster Pack (a dodge or dash the way you push the stick, about 4-5 m).
+  - Jet Packs (Reach and Halo 4): hold to fly up.
+  - Armor Lock: Noble Six kneels in a blue energy sheath; nothing hurts you, you can't move or shoot
+    until he's up again.
+  - Drop Shield: a blue bubble for 15 s that heals you inside and stops shots from outside it.
+  - Regeneration Field: a gold ring that heals you inside it.
+  - Hardlight Shield: Halo 4's orange shield in front of you, stopping hits from the front; you walk
+    slower while it's up.
+  - Active Camo: enemies see and hear you far less; your gun shimmers.
+  - Hologram: a copy of Chief runs off the way you aim.
+  - Autosentry: Halo 4's turret hovers beside you and shoots enemies close by.
+  - Promethean Vision: enemies within 45 m glow through walls.
+  Armor Lock, Drop Shield, Regeneration Field and the Thruster Pack play Halo's own animation with the
+  camera behind Chief, as Halo does.
+- HALO 3 EQUIPMENT drops from enemies now and then (bosses always), like the guns: walk over it to
+  pick it up (one at a time). RB (Left Shift) uses it before your ability; its name shows in gold.
+  Bubble Shield, Regenerator, Trip Mine, Power Drainer, Flare (blinds enemies near it), Radar Jammer
+  (enemies near it have a hard time seeing you), Grav Lift, Deployable Cover, Auto Turret,
+  Invincibility (10 s) and Active Camo (10 s).
+- CONTROLS: the flashlight moved from RB to D-pad down (keyboard: still T). Your saved controller
+  layout is moved over for you.
+- Tester tools: "Drop every weapon" also lays out the Halo 3 equipment and grenades behind you.
+
+2.13
+----
+Run Setup.bat again after unzipping (the lever button press is built from your Master Chief
+Collection's Halo 4).
+- Stance breaks are real now: when your hits run out an enemy's stance, it staggers with Elden
+  Ring's own stance break (drops to a knee, a rider's horse buckles). Assassinations from the front,
+  and on bosses and big enemies from any side, only work while it is staggered (before, bosses could
+  be assassinated right after a hit without staggering at all). One assassination per stagger.
+  Sneaking up behind a regular enemy still works any time. Bosses take about four melee hits to
+  stagger (or a lot of gunfire), big enemies three; regular enemies still stagger from one.
+- Halo prompts at doors ("Push Y to open door", "Push Y to close door", or why it won't open:
+  "Door is locked", "Door does not open from this side", "Door is blocked shut") and at treasure
+  chests ("Push Y to open chest").
+- Levers are Halo 4 buttons: Chief presses them with his fingertips, as in Halo 4.
+- Waygates (portals, like the one to Radahn's arena): "Push Y to enter portal", and after YES Chief
+  pushes his open hand into the portal, seen from his eyes.
+- Terminals: the whole Cortana animation plays now (it was cut off at the end), nothing of it is
+  hidden by the fade in and out, and the view no longer jitters against Chief's hands. The view is
+  narrower while it plays, so the terminal isn't tiny and you no longer see inside Chief's armour.
+  Taking Cortana back plays the full animation too. The chip goes into the terminal's slot at the
+  right height.
+- Resting: the screen could stay black for good when Elden Ring's grace menu didn't close (you had
+  to quit the game). The rest menu now comes up sooner, and if the grace menu ever won't close you
+  get Elden Ring's own menu instead of a black screen.
+- Title screen: the Halo menu is there straight away (Elden Ring's own list showed for a few
+  seconds if you pressed through quickly), and the Halo menu video in the background no longer goes
+  black for a moment.
+
+2.12
+----
+- Title menu: when Elden Ring has no CONTINUE (the character it would continue was deleted), the
+  Halo menu now shows LOAD GAME, NEW GAME, SYSTEM, QUIT GAME and each opens the right screen (every
+  entry used to open the one below it, and QUIT GAME couldn't be chosen).
+
+2.11
+----
+- New Game: choose your Spartan (Halo: CE, 2, 3, ODST, Reach or 4) and start with that game's guns.
+  Type your name in a Halo NAME: box, then check it on a Halo CONTINUE? screen (NO takes you back to
+  the name). Elden Ring's character creation is skipped.
+- Vehicles on new characters: once Melina gives you the Spectral Steed Whistle, D-pad up calls them
+  (the whistle went into your quick items without the game's own record of it, so nothing came).
+  Before that, calling one says "You haven't unlocked vehicles yet".
+- No more item pop-ups when you pick something up or are given something.
+- No shooting, grenades or melee while you're talking to someone right next to you (Melina can't be
+  shot during her talks). Melina and Torrent are never hit by your shots.
+- Invasions between Halo Ring players (Seamless Co-op): pause menu > Multiplayer > Invade a world.
+  You see each other as red Spartans. Your hits take their Halo shield and health as in Halo
+  multiplayer, kills count for medals, and when the invader kills everyone the announcer says
+  "Game Over". Co-op partners still can't hurt each other. Both players need 2.11.
+- Invaders fall with Halo's death animation; their Spartans and Elites no longer mix other
+  characters' armour pieces; the Halo 2 Battle Rifle's scope is blue again. Run Setup.bat again for
+  these three.
+- Seamless Co-op's MULTIPLAYER page has no Inventory row.
+
+2.10
+----
+- Invaders: the Spartan takes over once Elden Ring has finished bringing the invader in (not over its
+  arrival), and a dead invader's body lies on the ground where it fell (it could float at head
+  height).
+
+2.9
+---
+- Co-op: you see your partner crouch (Halo's crouched stance and crouch-walk). Run Setup.bat again
+  (the Spartans' crouch animations are built from your Master Chief Collection).
+- Partners' Spartans in their own armour colours (Master Chief's green, Noble Six's grey), not blue.
+- Both of you need 2.9. Unzip over your HaloRing folder, then run Setup.bat.
+
+2.8
+---
+- Co-op: smoother running for partners and invaders (no more legs jumping as their speed changes,
+  no flicker between standing and running), and the right strafe and back-pedal animations.
+- A partner's Torrent stays hidden under their vehicle.
+- Partners' shots: drawn for a single partner even when the game's and Steam's lists of players
+  don't pair up (and logged, to find what's left).
+- Both of you need 2.8. Unzip over your HaloRing folder; no need to run Setup again.
+
+2.7
+---
+- Co-op like Halo's co-op and multiplayer: you see the gun your partner holds, their shots fly
+  (contrails and the gun's sound from them), and the Spartan they appear as changes with their gun's
+  game (a Reach gun makes them Noble Six, a Halo 3 gun the Halo 3 Spartan, and so on). A gun or
+  grenades on the ground show for both of you, and when one of you takes it, it's gone for the
+  other. Their Warthog, Ghost, Mongoose or Banshee shows instead of their Torrent.
+- Partners and invaders run the way they move: forward, backwards, strafing, and in the air when
+  they jump or fall.
+- Both of you need 2.7. Unzip over your HaloRing folder; no need to run Setup again.
+
+2.6
+---
+- Co-op: the other players in your world are Spartans in blue team armour, the same Spartan for the
+  same friend every time, with Halo's green ally arrow and their name over their head. (Your friend
+  needs 2.6 too to see you as one.) Unzip over 2.5; no need to run Setup again.
+
+2.5
+---
+- Invaders are Spartans: Elden Ring's invaders (the scripted NPC ones too) and the Mimic Tear are
+  drawn as Halo Spartans in red team armour, at random from Halo: CE, 2, 3 and Reach, sometimes an
+  ODST Rookie or an Elite, each holding a gun from its own game. They face you and shoot you in
+  bursts, and the announcer calls "Slayer" when one invades. The Mimic Tear is Master Chief carrying
+  your gun. Run Setup.bat again.
+- They fight like Halo multiplayer: a shield and health of their own. Their shield lights up gold
+  (blue on Elites) when you hit it, flashes when it breaks, and recharges if you let up. When one
+  dies its body falls and stays on the ground, and its gun drops for you to pick up.
+- Elites shout "Wort! Wort! Wort!" when they spot you, and now and then in the fight.
+- The white light at the end of a dungeon: "Push Y to return to entrance" shows when you're at it,
+  and Y takes you straight out (no question, the Halo loading screen comes up at once).
+- Vehicles kill what they run over again (some were left standing at 1 HP).
+- Bosses that sat at 1 HP without dying (Flying Dragon Agheel) now die.
+- Co-op: the co-op starter always puts your Seamless Co-op settings back, even if something fails.
+
+
+2.4
+---
+- Co-op (optional) through Seamless Co-op: run "Co-op Setup.bat" once, then start with "Play Halo
+  Ring Co-op.bat". Pause menu > Multiplayer opens your world, joins a friend, invades, leaves, and
+  lists the players in the session. Your co-op character has its own save; your normal Seamless
+  Co-op save and settings are left alone. See CO-OP in README.txt.
+- The announcer: "Teammate gained" when someone joins your game.
+- Halo 3's medals: Double Kill, Triple Kill, Overkill and up for quick kills, Killing Spree,
+  Killing Frenzy and up for kills without dying, with Halo 3's own announcer lines and the medals
+  popping up over the motion sensor. Killing a friendly NPC: "Betrayal". Run Setup.bat again.
+- You can't hit characters you can't see: Melina stands invisible at graces, and a swing at the air
+  could kill her.
+- Tester tools: each one now waits for the game and says "Done", or tells you why nothing happened
+  (the game isn't running with Halo Ring, you're not in the world, or the tool isn't in the HaloRing
+  folder you play from). They also work from any folder now, even straight from the zip.
+
+
+2.3
+---
+- A terminal you haven't found yet: Chief now raises his open hand and presses the panel with it,
+  Halo 4's own button push from its first mission, Dawn. Run Setup.bat again.
+- TERMINAL ACTIVATED now shows in front of the terminal (the terminal hid it up close).
+- Halo 4's crosshairs turn red on an enemy, and the precision guns' centre dot (Magnum, Battle
+  Rifle, DMR, Sniper Rifle, Carbine, Beam Rifle, Light Rifle, Binary Rifle and others) only appears
+  on a head, as in Halo 4. Run Setup.bat again.
+- Forerunner guns (Light Rifle, Suppressor, Binary Rifle, Scattershot, Boltshot, Incineration
+  Cannon) flash orange when they fire, not blue, violet or green, and the Boltshot no longer
+  glows green while charging.
+- Halo 4's Spartan Laser makes its charging sound.
+
+
+2.2
+---
+- The title screen's menu in Halo's style: Continue, Load Game, New Game, System and Quit Game in the
+  Halo font on a dark panel, the chosen one lit in Halo blue. Everything works as before (it follows
+  Elden Ring's own menu). title_menu=0 in settings\halomod_hud.txt brings back Elden Ring's.
+- Halo loading screens: every load (Continue, fast travel, dying, quitting to the title) shows one of
+  the Master Chief Collection's own campaign loading screens, from Halo: Combat Evolved, 2, 3, ODST,
+  Reach or 4 at random, with a Halo quote and who said it. Run Setup.bat again for them (they come
+  from your own MCC). halo_loading_screens=0 in settings\halomod_hud.txt brings back Elden Ring's.
+- Boss banners in Halo blue: ENEMY FELLED, GREAT ENEMY FELLED, DEMIGOD FELLED and LEGEND FELLED now
+  read THREAT NEUTRALIZED, and GOD SLAIN reads FIGHT FINISHED. Run Setup.bat again.
+- A terminal you haven't found yet: Chief presses its panel (Halo 4's Requiem tower scene) and the
+  terminal is activated. After that, resting at it uploads Cortana as before. Run Setup.bat again.
+- The terminal scenes cut in and out with a quick fade through black, as in Halo 4, instead of the
+  camera swinging between your view and Chief's eyes (it could pass through the terminal).
+- Terminal prompts: "Press Y to activate terminal" at one you haven't found yet, "Press Y to upload
+  Cortana" at the others. When Elden Ring won't let you use one (enemies nearby), the prompt says so
+  instead of Chief pressing the panel again and again.
+- Calling a vehicle is more reliable: the whistle could be missed when you held still after choosing
+  from the vehicle menu, and then nothing came until you rested or reloaded. It now presses again
+  until the game takes it, and if the vehicle still can't come, you're told so.
+- Elden Ring's tutorial pop-ups and its item pick-up list are off (elden_popups=1 in
+  settings\halomod_hud.txt brings them back).
+- At a fog gate: "Push Y to traverse fog gate". A fog gate next to a grace's terminal now takes Y
+  (Chief started uploading Cortana instead).
+- Halo: Combat Evolved's Plasma Pistol has its charging sound too. Run Setup.bat again.
+
+
+2.1
+---
+- The vehicle menu: D-pad up (H) opens it and you choose what Torrent comes as: Halo: Combat
+  Evolved's Ghost, Halo 2's Warthog, Halo 3's Mongoose or Halo: Reach's Banshee, each with its own
+  engine sounds and Chief at the controls. Riding, the menu swaps vehicles on the spot or gets off.
+  Run Setup.bat again for them.
+- The Banshee flies, with Halo 3's and Reach's controls: the left stick flies toward where you look,
+  LT (or B) boosts, A with a direction does a barrel roll or a flip; let go and it hovers. Getting
+  off lands it first.
+- Calling a vehicle is quicker and more reliable (the whistle waits for the game to allow it, and
+  tries again), and getting off uses Elden Ring's own dismount.
+- Vehicles run people over: enemies and anyone else in the way of a fast vehicle are hurt, killed
+  and thrown (bosses only hurt).
+- Terminals no longer float above their spot while you ride or fly.
+- Elden Ring's "Y" prompts are gone (doors, items, people, ladders): the actions still work with Y.
+  elden_prompts=1 in settings\halomod_hud.txt brings them back.
+- The title screen plays the menu music of the game whose menu is behind it: Halo: Combat Evolved,
+  Halo 3, ODST, Reach and Halo 4 each have their own (the Master Chief Collection's own menu suites;
+  Halo 2 keeps Halo 2's). Run Setup.bat again for them.
+- Halo 2's Plasma Pistol has its charging sound when you hold the trigger. Run Setup.bat again.
+- Boxes, barrels, pots and crates break when you shoot them or hit them with a melee blow (shots
+  only broke what stood against a wall, and melee broke nothing). A Gravity Hammer slam breaks what's
+  around it.
+
+
+2.0
+---
+- The pause menu, as in the Master Chief Collection: Start (Esc) opens HaloRing's own menu over
+  Elden Ring's, with Resume, Status, Messages, Multiplayer, Settings and Quit.
+  - Settings: a field of view slider (you see the change at once), Controls (put any Halo control on
+    another key or controller button, or restore the defaults) and Elden Ring options (the game's
+    own System screen for graphics, sound and the rest).
+  - Quit: to the title screen or straight to the desktop, saving first as Elden Ring's Quit Game does.
+- After quitting to the title screen, a Halo main menu plays behind the title again.
+- Halo physics: a Gravity Hammer blow throws enemies off their feet (not bosses), and your shots
+  and explosions break what Elden Ring's own attacks break: pots, jars, crates, fences.
+- Halo 4 Sniper Rifle crosshair as in Halo 4: a dot at rest, the ring springs out after each shot
+  and closes in as the bolt cycles.
+- Halo 4 guns have their muzzle flash again (the Assault Rifle's and the others' were missing).
+- Halo 4 energy meters: the Energy Sword, Spartan Laser and Beam Rifle show their own segmented bars
+  (the sword showed the Assault Rifle's bullets). Run Setup.bat again.
+
+
+1.27
+----
+- The title screen plays a Halo main menu behind HALO RING, a different game's each time you start
+  (Halo CE, 2, 3, ODST, Reach or 4), from your own Master Chief Collection. Run Setup.bat again.
+  To always get one, put menu=h3 (or h1, h2, odst, reach, h4; off for none) in
+  settings\halomod_title.txt.
+- Hammer jumps: swing the Gravity Hammer at your feet (look down) on the ground or as you leave it,
+  and its blast throws you up, as in Halo 3 (it doesn't hurt you).
+- Halo 4's shots look like Halo 4's: the Suppressor, Light Rifle, Binary Rifle, Scattershot,
+  Boltshot, Needler, Plasma Pistol, Fuel Rod, Railgun, rockets and the rest fly with their own
+  tracers and glows (they were flat orange dots). Run Setup.bat again.
+- Halo 4 crosshairs: the Sniper Rifle's arcs sit around the dot and regrow after each shot; the
+  Binary Rifle has its four brackets. The Target Designator's blue box is gone: its charge bars
+  fill as it charges (the Railgun, Spartan Laser and Plasma Pistol charge meters fill too).
+- Sticky Detonator: the reload loads a grenade you can see (the hand loaded nothing).
+- Halo 4 scopes: zooming with the Battle Rifle, DMR, Magnum, Sniper Rifle, Carbine, Beam Rifle,
+  Binary Rifle, Light Rifle, Rocket Launcher, Spartan Laser, Fuel Rod and Incineration Cannon shows
+  that gun's own Halo 4 scope view. Run Setup.bat again.
+- Halo 4 guns look right: Covenant guns (Plasma Pistol, Needler, Carbine, Beam Rifle, Concussion
+  Rifle) have their Halo 4 colours and sheen instead of plain white; the Light Rifle, Boltshot and
+  Scattershot glow orange; the Target Designator's screen is green; the Assault Rifle's counter and
+  compass and the Battle Rifle's sight are blue.
+- Halo 4 shots: the Spartan Laser fires its red beam, the Incineration Cannon its Forerunner fireball
+  with its trail, and the Boltshot's charged blast can be seen.
+- Halo 4's machine gun turret sits in Chief's hands (it hung pointing at the ground).
+- Halo 4 scopes are centred on the crosshair.
+- Battery percentages in Halo 4's HUD: Spartan Laser, Energy Sword, Gravity Hammer, Plasma Pistol.
+- Gravity Hammers (Halo 3, Reach, Halo 4): RT swings with the gravity blast, B bashes with the
+  hammer's butt.
+- The Halo 4 Carbine fires green bolts (they were blue). The Incineration Cannon's and Railgun's shots
+  burst in fire (the Incineration Cannon showed the Fuel Rod's green blast).
+- Fixed a crash that could happen at random while the game started.
+- Tester tools (new folder): double-click to drop every gun, unlock all graces, bring bosses back
+  or turn god mode on/off while the game runs; the game confirms each on screen.
+- Gravemind and the Shipmaster join the Halo quotes. Quotes no longer repeat a line twice, and one
+  Halo 3 line that was cut short plays whole. Run Setup.bat again.
+
+
+1.26
+----
+- The graces are gone: only Halo 4's terminals stand there (no gold light or grace model). Regular
+  graces get Halo 4's small Forerunner plinth, boss graces the big Domain Terminal. Run Setup.bat
+  again for it.
+- Open-world graces (Limgrave and the rest of the Lands Between) have their terminals too (they
+  were missing).
+- Cortana's hologram appears on the terminal while you rest there.
+- Uploading Cortana at the plinth goes into its own slot; when the game misses the press after the
+  upload, the mod presses again.
+- The Arbiter joins the Halo quotes (Halo 2 and Halo 3). Run Setup.bat again for them.
+- Halo 4's machine gun turret is carried in third person, as in Halo 4. Run Setup.bat again.
+- The music loops non-stop in each area (it used to go quiet for a while after a few minutes).
+
+
+1.25
+----
+- The terminal's menu has "Listen to random Halo quote": Master Chief, Cortana and Sgt. Johnson's
+  exchanges from Halo: Combat Evolved, Halo 2 and Halo 3, in their own voices, with the games'
+  subtitles (Halo: Combat Evolved has none: the speaker and the game show instead). Run Setup.bat
+  again for them.
+- The "Press Y to upload Cortana" prompt no longer shows over the pause menu.
+
+
+1.24
+----
+- Resting at a terminal opens a Halo menu in place of Elden Ring's grace menu: the grace's name on
+  top, "Pass time" (morning, noon or nightfall) and "Leave", where Chief takes Cortana's chip out of
+  the terminal and puts it back in his helmet. Chief stays at the terminal until then. Melina's talks
+  at a grace still happen (the menu waits until she's done). Run Setup.bat again for the graces'
+  names.
+- Roundtable Hold's grace keeps Elden Ring's look and menu (no terminal there).
+- Terminals at the graces of castles and dungeons seen from outside them (they were missing), and
+  they stay while you rest. Their light strips glow as in Halo 4 (they were plain grey).
+- Fixed: frames dropped next to terminals and doors (any Elden Ring prompt in reach).
+- Fixed: doors and other prompts sometimes needed several presses of Y.
+- Fixed: resting a second time could leave Chief frozen at the grace.
+- Halo 4's Forerunner guns are textured: the Binary Rifle, Suppressor, Incineration Cannon, Spartan
+  Laser and Fuel Rod Cannon had flat grey metal; the Suppressor's and Incineration Cannon's glows
+  are orange (they were white). Run Setup.bat again for them.
+
+
+1.23
+----
+- Sites of grace are Halo 4's Cortana terminals: each grace is a Forerunner Domain Terminal, and
+  "Press Y to upload Cortana" plays Chief taking Cortana's chip from the back of his helmet and
+  plugging it in (Halo 4's own first-person animation), then opens the grace's menu. A new grace
+  shows "TERMINAL ACTIVATED" in blue (English game text). Run Setup.bat again for them.
+- Ladders have no "Climb" / "Descend" prompt any more: walk into a ladder, from the bottom or the
+  top, and Chief grabs it.
+- Grenade and rocket jumps: your own blasts throw Chief, with each gun's own push from its Halo game
+  (rockets 8-9 m/s, Halo: Combat Evolved's rocket twice that; frag and plasma grenades a little less).
+  They hurt your shield as they do in Halo. Run Setup.bat again for them.
+- Halo 4's guns fixed: Chief's hands hold every gun properly (they floated off the grips, with loose
+  finger armour and guns too close), his gloves show, the Railgun charges and fires its rail shot,
+  the Sticky Detonator sticks and goes off on your next pull, the Binary Rifle is accurate, and the
+  Energy Sword has its blue blade. Run Setup.bat again for them.
+- Every shotgun from Halo 3, ODST, Reach and Halo 4 fires its full spread of pellets (they fired one).
+- Halo 4's guns show Chief's Halo 4 legs when you look down.
+- Assassinations are Halo: Reach's or Halo 4's at random (Halo 4's own animations, knife and sounds;
+  big enemies always get Reach's). Run Setup.bat again for Halo 4's.
+- Rykard's second phase starts with a full health bar, and every hit in it shows on the bar.
+- The music loops without gaps: Halo: Combat Evolved's tracks no longer drop out at every loop, and
+  the tracks that are whole songs flow from their ending back into their start.
+
+
+1.22
+----
+- Halo 4's guns have Halo 4's own sounds (every shot's layers, reloads and the rest, from Halo 4's
+  Wwise sound banks) and Halo 4's own HUD: the shield bar, grenade counts, each gun's picture, ammo
+  strip and crosshair, and the motion sensor. Their on-gun ammo counters count (Assault Rifle,
+  Battle Rifle, DMR, Covenant Carbine). Run Setup.bat again for them.
+- Malenia's hitbox was the size of her whole flower (15 m across): rockets burst far in front of
+  her. Every enemy's hitbox now stays close to its body.
+- Rykard's second health bar drains as you hit him (it stayed empty).
+- Malenia always dies when her last hit point is taken (she could keep 1 HP in her second phase).
+- Fog walls and graces work on the first press again (the mod kept pressing Elden Ring's crouch
+  in the background).
+- Halo 3's Battle Rifle scope lens is blue glass, as in Halo 3 (it was black). Run Setup.bat again.
+
+
+1.21
+----
+- Bosses with a second phase get it again: Malenia, Rykard, Maliketh and the others no longer die
+  at the end of their first phase. A boss's last hit point is taken by a hit of the game's own, so
+  the game decides whether the fight goes on.
+- Halo 4's guns (a first look): 27 guns, labelled "(Halo 4)", in Chief's Halo 4 arms with their own
+  animations. Setup builds them when Halo 4 is installed in the Master Chief Collection. For now they
+  use Halo 2's sounds and HUD; their own come next.
+- Fixed: Chief could die right after closing a menu (a jump from before the menu counted as a long
+  fall).
+
+
+1.20
+----
+- HaloRing now has its own first-person camera. No other mod is needed. If you added an "erfps2"
+  folder for an older version, delete it.
+  - The view is 90 degrees tall, as before. Chief's body turns with your view, and cutscenes keep
+    their own camera.
+  - Strafing with a controller no longer swings the view around (Elden Ring's camera used to turn
+    itself to follow your character).
+  - Looking up and down is faster, and the view tilts like a head instead of pivoting like a camera.
+    You can look up to 85 degrees and down to 70.
+  - New settings in settings\halomod_look.txt: vertical= (up/down speed), look_up= / look_down=
+    (how far you can look), fov= (field of view across the screen).
+- Halo CE's flashlight on RB (T on keyboard): CE's own beam with its rings of light. No battery: it
+  stays on until you press it again. The rings come from Setup's Halo: Combat Evolved step (without
+  Halo CE it is a plain beam). Elden Ring's Lantern only stands in if the beam can't be drawn.
+- Fixed: with the game rendering below your screen's resolution, the flashlight lit nothing, and
+  dropped guns and effects could show through walls.
+- Fixed: Chief fell through some floors, for example in Volcano Manor.
+- Fixed: Chief could die right after loading in or respawning (he fell before the ground had loaded).
+- Chief's legs show again when you look down.
+- The launch message is gone.
+
+
+1.19
+----
+- Halo 3's Needler fires pink needles again (they were white).
+- Halo: Reach's HUD: the empty-shield flash no longer shows a small extra bar inside the shield bar.
+- Invaders (red phantoms) can be damaged.
+
+
+1.18
+----
+- The mod is now called HaloRing: start the game with haloring.me3, and run Setup.bat again.
+- Halo: Combat Evolved's music no longer buzzes (Limgrave, Liurnia and others).
+- Boss health bars go down with your Halo damage (Fire Giant, Godskin Duo).
+- Halo 2's guns are labelled "(Halo 2)" like the other games' guns, and Setup lists them.
+
+
+1.17
+----
+- A kill barrier: falling into the void kills Chief, as in Halo.
+- Chief no longer sinks into the floor with a short jump (Elden Ring's own crouch got stuck on).
+- Less sliding on steep branches, and no more flings off them.
+- Dropped guns no longer float high in the sky.
+
+
+1.16
+----
+- Halo music in place of Elden Ring's soundtrack: each area and boss has its own track from Halo CE,
+  2, 3, ODST or Reach, played Halo-style (a few minutes, then quiet).
+
+
+1.15
+----
+- Chief takes damage again (enemies could not hurt him in 1.14).
+- Parries stagger the enemy every time.
+
+
+Older versions: Halo 2's guns, grenades, shields, HUD, movement and sounds; Chief's arms and legs;
+Halo 2's death camera; Torrent as the Warthog; the guns of Halo: Combat Evolved, Halo 3, Halo 3: ODST
+and Halo: Reach; the HALO RING title screen; and the Master Chief Collection's menu sounds.

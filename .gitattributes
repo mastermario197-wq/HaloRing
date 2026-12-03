@@ -1,0 +1,4 @@
+*.patch -text
+*.wem binary
+*.dll binary
+*.exe binary

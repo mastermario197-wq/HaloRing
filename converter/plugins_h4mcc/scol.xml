@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<plugin game="Halo4" baseSize="0x18">
+	<revisions>
+		<revision author="Lord Zedd" version="1">Portin without generation</revision>
+	</revisions>
+	<tagblock name="Random Ordnance Drop List" offset="0x0" visible="true" elementSize="0x4">
+		<stringid name="Ordnance Name" offset="0x0" visible="true" tooltip="This must match one of the global ordnance objects." />
+	</tagblock>
+	<tagblock name="Player Ordnance Drop Groups" offset="0xC" visible="true" elementSize="0xC">
+		<tagblock name="Player Ordnance Drops" offset="0x0" visible="true" elementSize="0x24">
+			<ascii name="Ordnance Name" offset="0x0" size="0x20" visible="true" tooltip="This must match one of the global ordnance objects." />
+			<float32 name="Ordnance Frequency" offset="0x20" visible="true" tooltip="chance that an ordnance from this group will be chosen" />
+		</tagblock>
+	</tagblock>
+</plugin>

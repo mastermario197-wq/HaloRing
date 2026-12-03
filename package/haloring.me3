@@ -1,0 +1,22 @@
+# HaloRing, for me3 (https://github.com/garyttierney/me3).
+# Start the game by opening this file with me3, or:  me3 launch -g eldenring -p haloring.me3
+profileVersion = "v1"
+
+# The mod hooks game code (camera, input); this keeps the game's anti-tamper from undoing those hooks.
+disable_arxan = true
+
+# The mod locks your level and runes, so it plays on its own save. To bring a character over, copy
+# ER0000.sl2 to ER0000_halo.sl2 in %APPDATA%\EldenRing\<your id>\ (see README.txt).
+savefile = "ER0000_halo.sl2"
+
+[[supports]]
+game = "eldenring"
+
+# HaloRing.
+[[natives]]
+path = "halomod_rs.dll"
+
+# The HALO RING title screen, built by Setup from your own Elden Ring (empty until then).
+[[packages]]
+id = "halo-ring-title"
+path = "title"
