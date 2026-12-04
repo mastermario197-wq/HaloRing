@@ -6,7 +6,7 @@ games installed) and Elden Ring.
 Co-op is possible with Seamless Co-op, but you must install it from the owner's page:
 [Seamless Co-op (Elden Ring) at Elden Ring Nexus - Mods and Community](https://www.nexusmods.com/eldenring/mods/510).
 
-Got something to share about the mod? [Tell us here](https://docs.google.com/forms/d/e/1FAIpQLSerz0Wr5Fmp5IpZ_yfWP77ZeZeWCfh-qUqdc5kMyBwB9yCEXA/viewform?usp=publish-editor).
+Got something to share about the mod? [Tell me here](https://docs.google.com/forms/d/e/1FAIpQLSerz0Wr5Fmp5IpZ_yfWP77ZeZeWCfh-qUqdc5kMyBwB9yCEXA/viewform?usp=publish-editor).
 
 ## About this repository
 
