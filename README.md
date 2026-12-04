@@ -3,6 +3,8 @@
 Halo.. in Elden ring?? Yup. This requires your own legally obtained version of Halo MCC (with all halo
 games installed) and Elden Ring.
 
+**[Download HALO RING EARLY BETA](https://github.com/mastermario197-wq/HaloRing/releases/latest/download/HALO-RING-EARLY-BETA.zip)** (or see [all releases](https://github.com/mastermario197-wq/HaloRing/releases)). Unzip it, run `Setup.bat`, then start the game with `haloring.me3`.
+
 Co-op is possible with Seamless Co-op, but you must install it from the owner's page:
 [Seamless Co-op (Elden Ring) at Elden Ring Nexus - Mods and Community](https://www.nexusmods.com/eldenring/mods/510).
 
